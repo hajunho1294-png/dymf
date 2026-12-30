@@ -1,1 +1,373 @@
-<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>동양 M&amp;F 홈페이지</title><meta http-equiv="refresh" content="0;url=files/index.html"></head><body><a href="files/index.html">홈페이지 열기</a></body></html>
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>동양 M&amp;F 홈페이지</title>
+<link rel="icon" type="image/svg+xml" href="symbol.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400..900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--or:#f58220;--navy:#14233f;--or-text:#a84a00;--slate:#3b5b85;--sky:#e8eef5;--beige:#f6eddd;--tint:#fcecd9;--green:#2f6b5e;--bg:#fffcf5;--ink:#14233f;--sub:#4c5870;--line:#ded6c8;
+--font:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+--fs-caption:13px;--fs-sm:15px;--fs-body:16px;--fs-title-s:18px;--fs-title-m:22px;--fs-title-l:clamp(28px,3.6vw,40px);--fs-display:clamp(32px,5vw,52px)}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs-body)/1.65 var(--font);word-break:keep-all;overflow-wrap:break-word;overflow-x:clip;padding-top:env(safe-area-inset-top,0px)}
+button,input,select,textarea,output{font-family:inherit}
+h1,h2,h3,p,ul,ol,dl,dd,figure,fieldset{margin:0;padding:0;border:0}li{list-style:none}
+h1,h2{font-weight:800;line-height:1.25;letter-spacing:-.02em;text-wrap:balance}h1{font-size:var(--fs-title-l)}.hero h1{font-size:var(--fs-display)}h2{font-size:var(--fs-title-l)}
+h3{font-size:var(--fs-title-m);font-weight:700;line-height:1.4}.s{font-size:var(--fs-title-s);font-weight:700}
+.sm{font-size:var(--fs-sm)}.cap{font-size:var(--fs-caption);line-height:1.5}.sub{color:var(--sub)}
+.band,header,footer{padding-inline:max(5vw,16px)}.band{padding-block:clamp(40px,5.5vw,76px)}.in{max-width:1240px;margin:auto}
+.top{padding-bottom:0}.lead{color:var(--sub);max-width:62ch;margin-top:10px}
+.beige{background:var(--beige)}.sky{background:var(--sky)}.tint{background:var(--tint)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px 24px;margin-bottom:26px}
+a{color:var(--slate)}.more{font-weight:700;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:5px}
+.go{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border:0;border-radius:6px;background:var(--navy);color:#fff;font-size:var(--fs-body);font-weight:700;line-height:1.3;text-decoration:none;cursor:pointer}
+.go.line{background:transparent;color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
+.go.alt{background:transparent;color:var(--slate);box-shadow:inset 0 0 0 1.5px var(--slate)}
+:focus-visible{outline:3px solid #2f7bff;outline-offset:2px}main:focus{outline:0}
+svg{display:block}.gf{display:flex;flex-wrap:wrap;gap:8px}
+.gf button{font:600 var(--fs-body)/1.3 var(--font);color:var(--ink);background:none;border:1.5px solid #c9bfac;border-radius:6px;min-height:44px;padding:8px 14px;cursor:pointer}
+.gf button[aria-pressed=true]{background:var(--or);border-color:var(--or);font-weight:700}
+.sw{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:8px}.half .sw,.half.sw{grid-template-columns:repeat(7,minmax(0,1fr))}
+.sw button{height:46px;border:2px solid #14233f40;border-radius:5px;cursor:pointer;padding:0}.sw button[aria-pressed=true]{border-color:#fff;box-shadow:0 0 0 3px var(--or)}
+@media(max-width:900px){.sw{grid-template-columns:repeat(7,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:8;background:var(--bg);border-bottom:1px solid var(--line)}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:4px 12px;min-height:68px}
+.logo{display:block;flex:none}.logo img{display:block;width:auto;height:46px}
+nav{display:flex;gap:4px;margin-left:auto}nav a{display:flex;align-items:center;min-height:44px;padding:0 14px;color:inherit;text-decoration:none;font-weight:600;white-space:nowrap;border-bottom:3px solid transparent}nav a[aria-current]{border-color:var(--or)}nav a:hover{color:var(--or-text)}
+header .go{background:var(--or);color:var(--navy);white-space:nowrap}
+#mb,nav .mo{display:none}
+@media(max-width:560px){header .in{min-height:60px}header .in>.go{display:none}
+#mb{display:grid;place-items:center;width:48px;height:48px;margin-right:-10px;padding:0;border:0;background:none;color:var(--navy);cursor:pointer}#mb svg{width:28px;height:28px}#mb[aria-expanded=true] .o,#mb[aria-expanded=false] .x{display:none}
+nav{display:none;position:absolute;inset:100% 0 auto;flex-direction:column;gap:0;background:var(--bg);border-block:1px solid var(--line);padding:4px max(5vw,16px) 12px;box-shadow:0 10px 16px #14233f1f}header.open nav{display:flex}
+nav a{min-height:52px;padding:0;border-bottom:1px solid var(--line);font-size:var(--fs-title-s)}nav a[aria-current]{border-color:var(--line);color:var(--or-text);font-weight:700}nav .mo{display:flex}nav a:last-child{border:0}}
+@media(min-width:561px) and (max-width:860px){nav{gap:0}nav a{padding:0 9px;font-size:var(--fs-sm)}}@media(min-width:561px) and (max-width:760px){header .in>.go{display:none}}
+</style></head><body>
+<header><div class="in"><a class="logo" href="#home"><picture><source media="(max-width:560px)" srcset="symbol.svg"><img src="logo.svg" alt="동양 M&amp;F 사무용가구 홈"></picture></a>
+<button type="button" id="mb" aria-expanded="false" aria-controls="menu" aria-label="메뉴 열기"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path class="o" d="M4 7h20M4 14h20M4 21h20"/><path class="x" d="M6 6l16 16M22 6L6 22"/></svg></button><nav id="menu" aria-label="메뉴"><a href="#products">제품</a><a href="#p-partit">파티션</a><a href="#layout">레이아웃 미리보기</a><a href="#about">회사 소개</a><a class="mo" href="#contact">견적 문의</a></nav><a class="go" href="#contact">견적 문의</a></div></header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="tintx" color-interpolation-filters="sRGB" x="0" y="0" width="1" height="1"><feColorMatrix values=".237 0 0 0 0 0 .171 0 0 0 0 0 .139 0 0 0 0 0 1 0"/></filter><filter id="tint" color-interpolation-filters="sRGB" x="0" y="0" width="1" height="1"><feColorMatrix id="tm" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0"/></filter><filter id="tintu" color-interpolation-filters="sRGB" x="0" y="0" width="1" height="1"><feColorMatrix id="tmu" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0"/></filter><filter id="tintl" color-interpolation-filters="sRGB" x="0" y="0" width="1" height="1"><feColorMatrix id="tml" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0"/></filter><filter id="tintb" color-interpolation-filters="sRGB" x="0" y="0" width="1" height="1"><feColorMatrix id="tmb" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0"/></filter><filter id="tintd" color-interpolation-filters="sRGB" x="0" y="0" width="1" height="1"><feColorMatrix id="tmd" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0"/></filter></svg>
+<main tabindex="-1">
+
+<div data-v="home">
+<style>
+.hero{background:var(--or);padding-block:clamp(28px,4vw,52px) 26px}.hero .in{display:flex;flex-wrap:wrap;gap:18px 40px;align-items:end;justify-content:space-between}.hero h1{flex:1 1 420px}.side{flex:0 1 400px;font-weight:600}.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.scene{position:relative;height:clamp(300px,45vw,680px);background:#8d8174;overflow:hidden}.scene img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:46% 60%}
+.w{filter:url(#tint)}.wx{filter:url(#tintx)}.tb{filter:url(#tintb)}.td{filter:url(#tintd)}.tu{filter:url(#tintu)}.tl{filter:url(#tintl)}
+[data-grain='1'] .wd,[data-grain='0'] .gn{visibility:hidden}[data-grain='0.62'] .gn{opacity:.62}
+.sl{--h:min(75vw,max(46vw,300px),76svh);--w:calc(var(--h)*4/3);background:var(--navy)}.sl ul{display:flex;gap:6px;height:var(--h);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}.sl ul::-webkit-scrollbar{display:none}.sl li{flex:0 0 var(--w);scroll-snap-align:center;scroll-snap-stop:always;opacity:.38;transition:opacity .4s}.sl li.on{opacity:1}.sl img{display:block;width:100%;height:100%;object-fit:cover}
+.slb{display:flex;align-items:center;justify-content:space-between;gap:12px;width:min(var(--w),100%);margin:auto;padding:8px 16px}
+.sl .nm{color:#fff;font-weight:700}
+.sl .ct{display:flex;gap:6px}.sl .ct button{display:grid;place-items:center;width:46px;height:46px;padding:0;border:0;border-radius:6px;background:var(--bg);color:var(--navy);cursor:pointer}.sl .ct svg{width:22px;height:22px}
+.sl [aria-pressed=true] .pa,.sl [aria-pressed=false] .pl{display:none}
+.colorhead{padding-bottom:22px}
+@media(min-width:901px){.pick .sw{grid-template-columns:repeat(13,minmax(0,1fr))}}
+.pick{background:var(--beige);padding-block:20px 24px}.now{display:flex;gap:4px 14px;flex-wrap:wrap;align-items:baseline;margin-bottom:12px}.now output{font-size:var(--fs-title-m);font-weight:700}
+</style>
+<section class="band hero"><div class="in"><h1>책상부터 파티션까지, 사무실 가구를 한곳에서</h1><div class="side"><p>실제 설치 현장 사진입니다. 사진 아래에서는 가구 색상도 바꿔 보실 수 있습니다.</p><div class="cta"><a class="go" href="#contact">견적 문의</a><a class="go line" href="tel:043-250-0124">전화 043-250-0124</a></div></div></div></section>
+<div class="sl" id="sl" role="region" aria-label="설치 현장 사진"><ul id="slu" tabindex="0" aria-label="사진 9장, 옆으로 넘겨 보기"></ul><div class="slb"><p class="nm" id="sln"></p><div class="ct"><button type="button" id="slp" aria-label="이전 사진"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="sls" aria-label="자동 넘김 멈추기" aria-pressed="false"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="pa" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="pl" d="M8 5l11 7-11 7z"/></svg></button><button type="button" id="slx" aria-label="다음 사진"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div></div>
+<section class="band colorhead"><div class="in"><h2>색상을 바꿔 보세요</h2><p class="lead">그림 아래에서 색상을 누르면 사무실의 가구가 그 색으로 바뀝니다.</p></div></section>
+<div class="scene" role="img" aria-label="햇빛이 드는 사무실에 책상, 중역 의자, 책장, 수납장, 파티션이 놓인 모습"><img src="room.webp" alt=""><img class="w wd" src="wood.webp" alt=""><img class="w gn" src="grain.webp" alt=""></div>
+<section class="band pick"><div class="in"><p class="now"><span>지금 보는 색상</span><output class="cn"></output></p><div class="sw wood" role="group" aria-label="가구 색상"></div><p class="cap sub" style="margin-top:12px">화면 색은 실제 샘플과 다를 수 있어요. 매장에서 샘플로 확인해 주세요.</p></div></section>
+<style>
+.goods a{color:inherit;text-decoration:none;display:block}.goods a:hover h3{text-decoration:underline;text-underline-offset:4px}.goods .opt{color:var(--or-text);font-size:var(--fs-caption);font-weight:700;margin-top:4px}
+.goods{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:32px 22px}.goods p{font-size:var(--fs-sm);color:var(--sub)}.pic{position:relative;aspect-ratio:760/364;background:#f0dcc8;border-radius:6px;margin-bottom:12px;overflow:hidden}.pic img,.pic i{position:absolute;inset:0;width:100%;height:100%}
+@media(max-width:620px){.goods{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}.goods h3{font-size:var(--fs-title-s)}.goods p{line-height:1.5}}
+@media(min-width:900px){#best,#rel{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.pt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px;align-items:center}@media(max-width:820px){.pt{grid-template-columns:minmax(0,1fr)}}
+.chips{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px}.chips i{aspect-ratio:1.4;border-radius:4px}
+</style>
+<section class="band"><div class="in"><div class="head"><h2>대표 제품</h2><a class="more" href="#products">제품 23종 모두 보기</a></div><div class="goods" id="best"></div></div></section>
+<section class="band" style="background:var(--navy);color:#fff"><div class="in pt"><div><h2>파티션 원단 112색</h2><p style="margin:10px 0 20px">위쪽과 아래쪽 원단을 따로 고르고, 맨 위에 유리도 넣어 볼 수 있습니다.</p><a class="go" style="background:var(--or);color:var(--navy)" href="#p-partit">원단 골라 보기</a></div><div class="chips" id="chips" aria-hidden="true"></div></div></section>
+<style>
+.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:22px}
+.slot{border:2px dashed #a99c84;border-radius:8px;background:var(--bg);display:grid;place-items:center;text-align:center;padding:16px;color:var(--sub);font-size:var(--fs-sm);font-weight:600}
+#zoom{border:0;padding:0;background:none;max-width:96vw;max-height:94vh}#zoom::backdrop{background:#0b1424d9}#zoom img{display:block;max-width:96vw;max-height:94vh;border-radius:8px;cursor:zoom-out}.case img{cursor:zoom-in;display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;margin-bottom:12px}.wait{display:inline-block;font-size:var(--fs-caption);font-weight:700;color:var(--or-text);background:var(--tint);border-radius:4px;padding:2px 8px;margin-bottom:6px}
+.intro{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 56px;align-items:center}@media(max-width:820px){.intro{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band beige"><div class="in"><div class="head"><div><h2>납품 사례</h2><p class="lead">가구를 납품하고 설치한 현장입니다.</p></div><a class="more" href="#about">회사 소개 보기</a></div><div class="cases caselist"></div></div></section>
+<section class="band"><div class="in intro"><div><h2>청주 남주동에서 직접 보고 고르세요</h2><p class="lead">책상, 의자, 수납장, 파티션을 취급하고 크기에 맞춘 제작 가구도 주문받습니다. 매장에서 색상 샘플과 원단 견본을 확인하실 수 있습니다.</p></div><div><p class="s">충북 청주시 상당구 성안로 74번길 83</p><p class="sub">월요일~토요일 09:00~17:30, 일요일 휴무</p><a class="more" href="#about">회사 소개 보기</a></div></div></section>
+<section class="band tint"><div class="in head" style="margin-block:0;align-items:center"><h2>필요한 가구를 알려 주세요</h2><div class="cta" style="margin:0"><a class="go" href="#contact">견적 문의</a><a class="go line" href="tel:010-8181-0711">휴대폰 010-8181-0711</a></div></div></section>
+</div>
+
+<div data-v="products" hidden>
+<section class="band"><div class="in"><h1>제품</h1><p class="lead">제품을 누르면 색상과 원단을 골라 볼 수 있습니다. 그림은 예시이며 실제 제품과 다를 수 있습니다.</p>
+<div class="gf" id="gf" role="group" aria-label="제품 종류" style="margin:24px 0 26px"></div><div class="goods" id="gl"></div>
+<p style="margin-top:32px"><a class="go alt" href="https://blog.naver.com/dym-ffurniture" target="_blank" rel="noopener">블로그에서 실제 사진 보기</a></p></div></section>
+</div>
+
+<div data-v="item" hidden>
+<style>
+.back{margin-bottom:8px}.tw{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px 44px;align-items:start}@media(max-width:820px){.tw{grid-template-columns:minmax(0,1fr)}}
+.stage{position:relative;aspect-ratio:4/3;border-radius:8px;overflow:hidden;background:#f0dcc8}.stage.wide{aspect-ratio:760/364}.stage img,.stage i{position:absolute;inset:0;width:100%;height:100%}
+.tw h2{font-size:var(--fs-title-s);font-weight:700;letter-spacing:0;margin:22px 0 8px}.tw output{color:var(--or-text);font-weight:800;margin-left:8px}
+.stage .op{position:absolute;inset:0;clip-path:inset(0 0 0 var(--x))}.stage .rl{position:absolute;right:2.5%;top:4%;width:30%;border:3px solid var(--bg);border-radius:8px;overflow:hidden;background:var(--bg)}.stage .rl div{position:relative;aspect-ratio:4/3;overflow:hidden}.stage .rl p{font-size:var(--fs-caption);font-weight:700;line-height:1.35;text-align:center;padding:4px 4px 2px;color:var(--ink)}
+.stage .bl{position:absolute;top:0;bottom:0;left:var(--x);width:4px;margin-left:-2px;background:#fff;box-shadow:0 0 6px #0006;pointer-events:none}.stage .bl svg{position:absolute;top:58%;left:50%;width:46px;height:46px;transform:translate(-50%,-50%);border-radius:50%;background:#fff;color:var(--navy);box-shadow:0 1px 6px #0006}.stage span{position:absolute;bottom:10px;background:var(--navy);color:#fff;font-size:var(--fs-sm);font-weight:700;line-height:1.4;padding:5px 11px;border-radius:5px;pointer-events:none}.stage .l{left:10px}.stage .r{right:10px;background:var(--or);color:var(--navy)}.stage input[type=range]{position:absolute;inset:0;width:100%;height:100%;min-height:0;margin:0;padding:0;opacity:0;cursor:ew-resize;touch-action:pan-y}.stage:has(input:focus-visible){outline:3px solid #2f7bff;outline-offset:2px}@media(max-width:480px){.stage .rl p{display:none}}
+.sticky{position:sticky;top:90px}@media(max-width:820px){.sticky{position:static}}
+.fabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px 8px;margin-top:16px}@media(max-width:480px){.fabs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.fabs button{font:600 var(--fs-caption)/1.4 var(--font);color:var(--ink);background:none;border:0;padding:0;cursor:pointer}.fabs i{display:block;aspect-ratio:360/185;background-size:400% auto;border-radius:4px;margin-bottom:5px;box-shadow:inset 0 0 0 1px #0002}.fabs button[aria-pressed=true] i{box-shadow:0 0 0 2px var(--bg),0 0 0 5px var(--or)}
+.near{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}.near i{display:block;aspect-ratio:360/185;background-size:400% auto;border-radius:6px;margin-bottom:6px;box-shadow:inset 0 0 0 1px #0002}.near b{display:block;font-weight:700}.ok{color:var(--green)}.fee{color:var(--or-text)}
+.gv{margin-top:14px}.shelf{display:flex;gap:16px;align-items:flex-end;margin-top:8px;padding:30px 22px 0;overflow-x:auto;scrollbar-width:thin;border-bottom:16px solid #b98a58;border-radius:0 0 4px 4px;background:linear-gradient(#f6eddd,#eadcc3);border-top-left-radius:8px;border-top-right-radius:8px;box-shadow:0 6px 10px #14233f1f}
+.book{position:relative;flex:none;width:138px;height:178px;padding:0;border:0;background:none;cursor:pointer;font-family:inherit;text-align:left;perspective:700px}.book>span{position:absolute;inset:0;display:block;border-radius:2px 5px 5px 2px;overflow:hidden;background:var(--navy);box-shadow:3px 0 0 #fff,4px 0 0 #cfc4ae,6px 2px 8px #14233f4d;transform-origin:0 100%;transition:transform .35s cubic-bezier(.2,.8,.3,1)}
+.book em{position:absolute;left:12px;top:0;width:calc(100% - 12px);height:116px;background:url(covers16.webp) 50% 0/auto 4300%}.book b{position:absolute;left:12px;right:0;bottom:0;height:62px;padding:9px 10px;background:var(--navy);color:#fff;font-size:var(--fs-body);font-weight:700;line-height:1.3}.book small{display:block;font-size:var(--fs-caption);font-weight:600;color:#ffd9b0}.book i{position:absolute;left:0;top:0;bottom:0;width:12px;background:var(--or);box-shadow:inset -3px 0 3px #0003}
+.book:hover>span{transform:translateY(-8px)}.book[aria-expanded=true]>span{transform:translateY(-20px) rotateY(-14deg)}
+.pull{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .45s ease,visibility .45s}.pull.on{grid-template-rows:1fr;visibility:visible}.pull>div{overflow:hidden}.pull .ph{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:22px}.pull .ph button{min-height:44px;padding:0 16px;border:1.5px solid #c9bfac;border-radius:6px;background:none;color:var(--ink);font:600 var(--fs-body)/1.3 var(--font);cursor:pointer}
+.gal .big{display:block;width:100%;padding:0;border:0;border-radius:8px;overflow:hidden;background:#e9e2d4;cursor:zoom-in;touch-action:pan-y}.gal .big img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain}.gal .gb{display:flex;align-items:center;justify-content:flex-end;gap:8px;margin:10px 0}.gal .gb b{margin-right:auto}.gal .gb button{display:grid;place-items:center;width:46px;height:46px;padding:0;border:0;border-radius:6px;background:var(--navy);color:#fff;cursor:pointer}.gal .gb svg{width:22px;height:22px}.gal .gt{display:flex;gap:8px;overflow-x:auto;padding:4px 4px 10px;scrollbar-width:thin}.gal .gt button{flex:none;width:104px;padding:0;border:0;border-radius:5px;overflow:hidden;cursor:pointer;opacity:.6}.gal .gt button[aria-pressed=true]{opacity:1;box-shadow:0 0 0 3px var(--or)}.gal em{display:block;aspect-ratio:4/3;background-size:100% auto}.gal .gb,.gal .gt{max-width:860px}.gal video{display:none;width:100%;aspect-ratio:4/3;object-fit:contain}.gal .vi video{display:block}.gal .vi .big img{display:none}.gal .gw.vi .big{cursor:pointer}.gal .vi .mg{visibility:hidden}.gal .pv{position:relative}.gal .pv::after{content:'';position:absolute;left:50%;top:50%;width:32px;height:32px;margin:-16px;border-radius:50%;background:#14233fd9 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M12 9l12 7-12 7z' fill='%23fff'/%3E%3C/svg%3E")}.gal .big{position:relative;cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' fill='none' stroke-linecap='round'%3E%3Cpath d='M23 23l12 12' stroke='%23fff' stroke-width='8'/%3E%3Ccircle cx='16' cy='16' r='11' fill='%23ffffff55' stroke='%23fff' stroke-width='6'/%3E%3Cpath d='M23 23l12 12' stroke='%2314233f' stroke-width='4.5'/%3E%3Ccircle cx='16' cy='16' r='11' stroke='%2314233f' stroke-width='3'/%3E%3Cpath d='M16 11v10M11 16h10' stroke='%2314233f' stroke-width='2.4'/%3E%3C/svg%3E") 16 16,zoom-in}.gal .big i{position:absolute;display:none;background:#ffffff59;box-shadow:0 0 0 2px var(--or);border-radius:3px;pointer-events:none}.gal .mg{display:none}@media(min-width:1080px) and (hover:hover){.gal .gw{display:grid;grid-template-columns:minmax(0,860px) minmax(0,1fr);gap:22px}.gal .mg{display:grid;place-items:center;position:relative;overflow:hidden;border-radius:8px;background:var(--beige)}.gal .mg img{position:absolute;display:none;max-width:none;aspect-ratio:4/3;object-fit:contain;background:#e9e2d4}.gal .mg p{text-align:center;color:var(--sub);padding:16px}.gal .mg svg{width:52px;height:52px;margin:0 auto 12px;color:var(--navy)}.gal .on img{display:block}.gal .on p{visibility:hidden}}
+.notes{margin:24px 0;background:var(--sky);border-radius:8px;padding:14px 18px;font-size:var(--fs-sm)}.notes li+li{border-top:1px solid #c9d6e5;margin-top:8px;padding-top:8px}
+</style>
+<section class="band"><div class="in"><a class="more back" href="#products">제품 목록</a>
+<div class="tw half"><div class="sticky"><div class="stage wide" id="ps" role="img" data-o="one"></div><div class="stage" id="st" role="img" data-o="two"></div><div data-o="part"><div class="stage" id="fs" role="img"></div><div class="near" id="fn"></div></div></div>
+<div><p class="sm sub" id="pk"></p><h1 id="pn"></h1><p class="lead" id="pd"></p>
+<div data-o="wood"><h2>색상<output class="cn"></output></h2><div class="sw wood" role="group" aria-label="가구 색상"></div></div>
+<div data-o="fix"><h2>색상<output>월낫</output></h2><i style="display:block;width:64px;height:46px;border:2px solid #fff;border-radius:5px;background:#3a2a22;box-shadow:0 0 0 3px var(--or)"></i></div>
+<div data-o="two"><div id="wbx"><h2>종류</h2><div class="gf" id="wbn" role="group" aria-label="종류"></div><div id="wbf"><h2>형태</h2><div class="gf" id="wbk" role="group" aria-label="형태"></div></div><p class="sm sub" id="wbm" aria-live="polite" style="margin-top:8px"></p></div><div id="cbx"><h2>단수</h2><div class="gf" id="cbn" role="group" aria-label="단수"></div><h2>형태</h2><div class="gf" id="cbk" role="group" aria-label="형태"></div><p class="sm sub" id="cbm" aria-live="polite" style="margin-top:8px"></p></div><div class="dr"><h2>색상 조합 예시</h2><div class="gf" id="tp" role="group" aria-label="색상 조합 예시"></div></div><h2>몸통<output id="bn"></output></h2><div class="sw" id="sb" role="group" aria-label="몸통 색상"></div><div class="dr"><h2>문짝<output id="dn"></output></h2><div class="sw" id="sd" role="group" aria-label="문짝 색상"></div></div></div>
+<div data-o="part"><h2>유리</h2><div class="gf" id="fg" role="group" aria-label="유리"></div><p class="sm sub" id="gn" style="margin-top:8px"></p><h2>원단 자리</h2><div class="gf" id="fp" role="group" aria-label="원단 자리"></div><h2 class="ok">추가 금액 없는 원단</h2><div class="gf" id="f0" role="group" aria-label="추가 금액 없는 원단"></div><h2>추가 금액 있는 원단</h2><div class="gf" id="f1" role="group" aria-label="추가 금액 있는 원단"></div><div class="fabs" id="fl" role="group" aria-label="원단"></div></div>
+<ul class="notes" id="pt"></ul><button type="button" class="go" id="pgo">이 제품으로 문의하기</button></div></div></div></section>
+<section class="band" id="shots" style="padding-top:0" hidden><div class="in"><h2>실제 설치 사진</h2><p class="lead" id="shd">책장에서 책을 누르면 사진이 펼쳐집니다.</p><div id="shl" style="margin-top:18px"></div></div></section>
+<section class="band beige"><div class="in"><h2 style="margin-bottom:26px">같은 종류의 다른 제품</h2><div class="goods" id="rel"></div></div></section>
+</div>
+
+<div data-v="about" hidden>
+<style>
+.photos{display:grid;grid-template-columns:2fr 1fr 1fr;gap:14px;margin-top:28px}.photos .slot{min-height:240px}@media(max-width:760px){.photos{grid-template-columns:1fr 1fr}.photos .slot{min-height:150px}.photos .slot:first-child{grid-column:1/-1}}
+.ba{position:relative;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:var(--navy);--x:50%}.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.ba .top{object-position:50% 0}.ba .b4{clip-path:inset(0 calc(100% - var(--x)) 0 0)}.ba i{position:absolute;top:0;bottom:0;left:var(--x);width:4px;margin-left:-2px;background:#fff;box-shadow:0 0 6px #0006;pointer-events:none}.ba i svg{position:absolute;top:50%;left:50%;width:46px;height:46px;transform:translate(-50%,-50%);border-radius:50%;background:#fff;color:var(--navy);box-shadow:0 1px 6px #0006}
+.ba span{position:absolute;bottom:10px;background:var(--navy);color:#fff;font-size:var(--fs-sm);font-weight:700;padding:5px 11px;border-radius:5px;pointer-events:none}.ba .l{left:10px}.ba .r{right:10px;background:var(--or);color:var(--navy)}.ba input[type=range]{position:absolute;inset:0;width:100%;height:100%;min-height:0;margin:0;padding:0;opacity:0;cursor:ew-resize;touch-action:pan-y}.ba:has(input:focus-visible){outline:3px solid #2f7bff;outline-offset:2px}
+.ba .bn{position:absolute;top:10px;right:10px;display:flex;align-items:center;gap:6px;background:var(--bg);color:var(--navy);border-radius:8px;padding:0 2px}.ba .bn b{font-size:var(--fs-sm);white-space:nowrap}.ba .bn button{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;background:none;color:inherit;cursor:pointer}.ba .bn svg{width:20px;height:20px}
+@media(max-width:760px){.photos .ba{aspect-ratio:4/3;grid-column:1/-1}}
+.wk{position:relative;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:var(--navy)}.wk ul{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}.wk ul::-webkit-scrollbar{display:none}.wk li{flex:0 0 100%;height:100%;scroll-snap-align:start;scroll-snap-stop:always}.wk img{display:block;width:100%;height:100%;object-fit:cover}
+.wk img[src="c/4.webp"]{object-fit:contain;cursor:zoom-in}.wk p{position:absolute;left:10px;bottom:10px;background:var(--navy);color:#fff;font-size:var(--fs-sm);font-weight:700;padding:5px 11px;border-radius:5px;pointer-events:none}.wk div{position:absolute;right:10px;bottom:10px;display:flex;gap:5px}.wk button{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:6px;background:var(--bg);color:var(--navy);cursor:pointer}.wk svg{width:20px;height:20px}.wk [aria-pressed=true] .pa,.wk [aria-pressed=false] .pl{display:none}
+@media(max-width:760px){.photos .wk{aspect-ratio:4/3}.photos .wk,.photos .slot:last-child{grid-column:1/-1}}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:22px;margin-top:26px}.steps li{border-top:3px solid var(--navy);padding-top:14px}
+.info div{border-top:1px solid #cdbfa8;padding:12px 0;display:grid;grid-template-columns:6em 1fr}.info dt{font-weight:700}.info dd a{font-weight:700;overflow-wrap:anywhere}
+</style>
+<section class="band"><div class="in"><img src="shop-photo.webp" alt="노란 간판과 파란 간판, 초록 차양이 있는 동양 M&amp;F 매장 전경 사진" width="1920" height="1080" style="display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:8px;margin-bottom:24px"><h1>2000년부터 사무용 가구를 다뤄 온 동양 M&amp;F</h1><p class="lead">동양 M&amp;F는 청주 남주동에 있는 사무용 가구점입니다. 2000년 7월에 시작해 지금까지 사무실과 회의실, 교육장, 식당에 필요한 가구를 납품하고 설치해 왔습니다.</p><p class="lead">책상과 의자, 수납장, 파티션을 한곳에서 고르실 수 있고, 기성품이 맞지 않는 자리에는 크기에 맞춰 제작해 드립니다. 색상과 원단은 매장에서 실제 견본을 보며 정하실 수 있습니다.</p><p class="lead">어떤 가구가 맞을지 아직 정하지 못하셨다면 공간 크기와 쓰실 인원만 알려 주세요. 함께 골라 드리겠습니다.</p>
+<div class="photos" style="grid-template-columns:1fr 1fr"><div class="wk" id="wk" role="region" aria-label="작업 사진"><ul id="wku" tabindex="0" aria-label="작업 사진 6장, 옆으로 넘겨 보기"></ul><p id="wkn"></p><div><button type="button" id="wkp" aria-label="이전 작업 사진"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="wks" aria-label="작업 사진 자동 넘김 멈추기" aria-pressed="false"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="pa" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="pl" d="M8 5l11 7-11 7z"/></svg></button><button type="button" id="wkx" aria-label="다음 작업 사진"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div><div class="ba" id="ba"><img src="w/a1.webp" alt="파티션과 책상을 설치한 뒤의 사무실" loading="lazy"><img class="b4" src="w/b1.webp" alt="파티션을 설치하기 전의 사무실" loading="lazy"><i><svg viewBox="0 0 46 46" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 15l-8 8 8 8M29 15l8 8-8 8"/></svg></i><span class="l">설치 전</span><span class="r">설치 후</span><input type="range" id="bar" min="0" max="100" step="0.5" value="50" aria-label="설치 전과 후 비교 막대"><div class="bn"><button type="button" id="bap" aria-label="이전 현장"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><b id="bac" aria-live="polite">1 / 3</b><button type="button" id="bax" aria-label="다음 현장"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div></div></div></section>
+<section class="band sky"><div class="in"><h2>이렇게 주문하세요</h2><ol class="steps"><li><h3>고르기</h3><p>홈페이지에서 가구 색상과 파티션 원단을 바꿔 보며 고릅니다.</p></li><li><h3>문의하기</h3><p>필요한 품목과 수량을 문자, 메일, 전화로 알려 주세요.</p></li><li><h3>확인하기</h3><p>매장에서 색상 샘플과 원단 견본을 직접 확인합니다.</p></li></ol></div></section>
+<section class="band beige"><div class="in"><div class="head"><div><h2>납품 사례</h2><p class="lead">가구를 납품하고 설치한 현장입니다.</p></div></div><div class="cases caselist"></div></div></section>
+<section class="band"><div class="in intro"><div><h2 style="margin-bottom:18px">오시는 길</h2><dl class="info"><div><dt>주소</dt><dd>충북 청주시 상당구 성안로 74번길 83 (남주동)</dd></div><div><dt>주차</dt><dd>건물 앞 주차 가능</dd></div><div><dt>영업시간</dt><dd>월요일~토요일 09:00~17:30<br>일요일 휴무</dd></div><div><dt>전화</dt><dd><a href="tel:043-250-0124">043-250-0124</a></dd></div></dl></div><div><img src="map.svg" alt="동양 M&amp;F 약도. 성안로74번길에 있으며 남주동소공원 동쪽, 무심천 모충교 근처입니다." width="963" height="740" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--line)"><p class="cap sub" style="margin:6px 0 14px">도로 자료 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap 기여자</a></p><div class="cta" style="margin:0"><a class="go" href="https://map.naver.com/p/search/%EC%B6%A9%EB%B6%81%20%EC%B2%AD%EC%A3%BC%EC%8B%9C%20%EC%83%81%EB%8B%B9%EA%B5%AC%20%EC%84%B1%EC%95%88%EB%A1%9C74%EB%B2%88%EA%B8%B8%2083" target="_blank" rel="noopener">네이버 지도에서 보기</a><a class="go line" href="https://map.kakao.com/?q=%EC%B6%A9%EB%B6%81%20%EC%B2%AD%EC%A3%BC%EC%8B%9C%20%EC%83%81%EB%8B%B9%EA%B5%AC%20%EC%84%B1%EC%95%88%EB%A1%9C74%EB%B2%88%EA%B8%B8%2083" target="_blank" rel="noopener">카카오맵에서 보기</a></div></div></div></section>
+</div>
+
+<div data-v="layout" hidden>
+<section class="band"><div class="in"><div id="lay">불러오는 중입니다.</div></div></section>
+</div>
+
+<div data-v="contact" hidden>
+<style>
+.must{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:22px;margin-top:22px}.must li{border-top:2px solid var(--navy);padding-top:12px}.must .hot b{color:var(--or-text)}.must b{display:block;font-size:var(--fs-title-s);font-weight:700}
+.ask{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:36px 56px;align-items:start}@media(max-width:820px){.ask{grid-template-columns:minmax(0,1fr)}}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}form>*{grid-column:1/-1}form>.h{grid-column:auto}@media(max-width:480px){form>.h{grid-column:1/-1}}label,legend{font-weight:600}
+input:not([type=checkbox]),select,textarea{display:block;width:100%;min-height:48px;margin-top:5px;padding:10px 12px;font-size:var(--fs-body);line-height:1.4;color:var(--ink);background:var(--bg);border:1px solid #8a7f6c;border-radius:5px}
+.ck>div{display:flex;flex-wrap:wrap;gap:0 18px;border-top:1px solid #d9c3a5;padding-top:8px;margin-top:8px}.ck b{flex:0 0 100%;font-size:var(--fs-caption);color:var(--sub)}.ck label{display:flex;align-items:center;gap:8px;min-height:44px}.ck input{width:20px;height:20px;accent-color:#a84a00}
+</style>
+<section class="band sky"><div class="in"><h1>견적 문의</h1><p class="lead">문의하시기 전에 네 가지만 확인해 주세요.</p><ul class="must"><li class="hot"><b>제작품은 반품·교환 불가</b>제작장, 제작 책상, 파티션처럼 주문을 받아 제작하는 품목은 반품과 교환이 되지 않습니다.</li><li><b>색상 추가 금액</b>기성품에 없는 나무 색상은 추가 금액이 있습니다. 기성품 색상은 제품마다 다릅니다.</li><li><b>상판 유리 별도</b>책상 상판 위에 까는 유리는 별도 구매입니다.</li><li><b>파티션 부속 별도</b>코너, 마감, 사각기둥은 별도 부품이며 추가 비용이 있습니다.</li></ul></div></section>
+<section class="band tint"><div class="in ask"><form id="f"><p id="msg" role="status" class="s"></p><label class="h">이름 또는 회사명<input id="q-name" autocomplete="organization"></label><label class="h">연락처<input id="q-tel" type="tel" autocomplete="tel"></label><label class="h">설치장소<input id="q-place"></label><label class="h">가구 색상<select id="q-color"></select></label><fieldset><legend>필요한 품목</legend><div class="ck" id="ck"></div></fieldset><label>수량, 크기, 기타 요청<textarea id="q-memo" rows="5"></textarea></label><div><button class="go">문의 내용 복사</button></div><div class="cta" id="snd" style="margin:0" hidden><a class="go alt" id="sms">문자 쓰기</a><a class="go alt" id="mail">메일 쓰기</a></div><label id="ow" hidden>복사할 내용<textarea id="out" rows="8" readonly></textarea></label></form>
+<div><h2 class="s" style="letter-spacing:0;margin-bottom:12px">바로 연락하기</h2><dl class="info"><div><dt>전화</dt><dd><a href="tel:043-250-0124">043-250-0124</a></dd></div><div><dt>휴대폰</dt><dd><a href="tel:010-8181-0711">010-8181-0711</a></dd></div><div><dt>메일</dt><dd><a href="mailto:hanara2009@hanmail.net">hanara2009@hanmail.net</a></dd></div><div><dt>블로그</dt><dd><a href="https://blog.naver.com/dym-ffurniture" target="_blank" rel="noopener">네이버 블로그</a></dd></div><div><dt>영업시간</dt><dd>월요일~토요일 09:00~17:30<br>일요일 휴무</dd></div></dl></div></div></section>
+</div>
+</main>
+<style>
+footer{background:var(--navy);color:#fff;padding-block:30px calc(30px + env(safe-area-inset-bottom,0px));font-size:var(--fs-sm)}footer a{color:#fff;font-weight:700;white-space:nowrap}
+.bar{display:none}@media(max-width:760px){.bar{position:fixed;inset:auto 0 0;z-index:8;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 16px calc(8px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid var(--line)}.bar .go:last-child{background:var(--or);color:var(--navy)}footer{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}}
+</style>
+<style>
+/* ===== 반응형: 화면 구간별 보정 (다른 스타일보다 뒤에 둔다) ===== */
+/* 태블릿 이하(~820px): 상세 미리보기를 위에 고정해 색을 고르는 동안 계속 보이게 */
+@media(max-width:820px){
+  .tw{display:block}
+  .sticky{position:sticky;top:calc(69px + env(safe-area-inset-top,0px));z-index:3;background:var(--bg);padding:10px 8px;margin:0 -8px 18px;border-bottom:1px solid var(--line)}
+  .sticky .stage{width:auto;max-width:100%;height:clamp(150px,27svh,300px);margin-inline:auto}
+  .near{margin-top:8px}.near i{display:none}.near div{text-align:center;line-height:1.4}
+  .tw button{scroll-margin-top:calc(69px + 27svh + 90px)}
+}
+/* 큰 휴대폰 이하(~560px): 햄버거 메뉴, 헤더 한 줄 */
+@media(max-width:560px){
+  .logo img{height:40px}.sticky{top:calc(61px + env(safe-area-inset-top,0px))}
+  .cta .go{flex:1 1 auto}
+  .info div{grid-template-columns:5em 1fr}
+  #pgo,form .go{width:100%}
+}
+/* 작은 휴대폰(~359px) */
+@media(max-width:359px){
+  :root{--fs-display:28px;--fs-title-l:25px}
+  header .go{padding-inline:12px}
+  .gf button{padding-inline:11px}.goods{gap:22px 12px}.sw{gap:6px}
+}
+/* 휴대폰 가로 화면: 높이가 낮아 고정 요소가 화면을 가리지 않게 */
+@media(max-height:480px){
+  header{position:relative;top:0}html{scroll-padding-top:12px}
+  .bar{display:none}footer{padding-bottom:calc(30px + env(safe-area-inset-bottom,0px))}
+  .hero{padding-block:22px 20px}.scene{height:78svh}
+}
+@media(max-height:480px) and (max-width:820px){.sticky{position:static}.sticky .stage{height:60svh}}
+@media(max-height:480px) and (min-width:821px){.sticky{top:10px}.sticky .stage{width:auto;max-width:100%;height:70svh;margin-inline:auto}.near i{display:none}}
+/* 작은 노트북(821~1100px): 첫 화면 제목이 세 줄로 깨지지 않게 */
+@media(min-width:821px) and (max-width:1100px){:root{--fs-display:40px}}
+/* 넓은 화면(1600px~) */
+@media(min-width:1600px){.in{max-width:1360px}.scene{height:min(42vw,78svh)}}
+</style>
+<footer><div class="in"><picture><source media="(max-width:560px)" srcset="symbol-reverse.svg"><img src="logo-reverse.svg" alt="" style="display:block;height:52px;margin-bottom:16px"></picture><p class="s">동양M&amp;F사무용가구</p><p>대표 하상준 · 사업자번호 301-07-87404</p><p>충북 청주시 상당구 성안로 74번길 83 (남주동)</p><p>전화 <a href="tel:043-250-0124">043-250-0124</a> · 휴대폰 <a href="tel:010-8181-0711">010-8181-0711</a></p></div></footer>
+<div class="bar"><a class="go line" href="tel:043-250-0124">전화</a><a class="go" href="#contact">견적 문의</a></div>
+<script>{
+const $=i=>document.getElementById(i),$$=s=>[...document.querySelectorAll(s)];
+// 이름, 색, 나뭇결 세기(0이면 단색)
+const C=[['월낫','#3a2a22',1],['메탈그레이','#8b8d8f',0],['오크샤머니','#7d6458',1],['연체리','#b86f43',1],['아카시아','#b08350',1],['파스텔오크','#dcc3a0',1],['메플(LT)','#ecd7a8',.62],['워시오크','#e2d1ba',.62],['공항','#c8bda4',1],['연회색','#cfd1d2',0],['백색(유광)','#ffffff',0],['백색','#f4f4f1',0],['망펄','#d59d6a',1]];
+// ---- 그림: 흰 나무 레이어에 필터로 색을 입힌다. -w는 단색용, -g는 나뭇결용 ----
+const WD='desk exec meet train round dine lab custom cabinet drawer ward shoes builtin podium etc'.split(' ');
+const im=(src,c='')=>`<img${c&&` class="${c}"`} src="${src}.webp" alt="" loading="lazy">`;
+// 나무 제품은 p/w1~w3.webp에 가로로 다섯 제품씩, 세로로 바탕·단색용·나뭇결용을 묶었다. 나머지는 p/n1.webp에 세로로 묶었다
+const PW=['desk exec meet cabinet builtin','custom train round dine lab','drawer ward shoes podium etc'].map(s=>s.split(' ')),PN='bench boss dinec locker meetc office partit sofa'.split(' ');
+const pic=k=>{const s=PW.findIndex(a=>a.includes(k)),L=(c,f,p)=>`<i class="${c}" style="background:url('p/${f}.webp') ${p}"></i>`;return s<0?L('','n1',`0 ${PN.indexOf(k)*100/7}%/100% 800%`):(k==='exec'?[['',0],['wx',2]]:[['',0],['w wd',1],['w gn',2]]).map(([c,r])=>L(c,'w'+(s+1),`${PW[s].indexOf(k)*25}% ${r*50}%/500% 300%`)).join('')};
+const mx=(id,h)=>{const [r,g,b]=[1,3,5].map(k=>(parseInt(h.slice(k,k+2),16)/255*1.04).toFixed(3));$(id).setAttribute('values',`${r} 0 0 0 0 0 ${g} 0 0 0 0 0 ${b} 0 0 0 0 0 1 0`)};
+// ---- 가구 색상 ----
+const sws=(e,p,fn)=>{e.innerHTML=C.map((c,i)=>`<button type="button" aria-label="${c[0]}" title="${c[0]}" style="background:${c[1]}"></button>`).join('');[...e.children].forEach((b,i)=>b.onclick=()=>fn(i))};
+const on=(e,i)=>[...e.children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+$('q-color').innerHTML='<option>상담 후 결정</option>'+C.map(c=>`<option>${c[0]}</option>`).join('');
+const wood=(i,u)=>{mx('tm',C[i][1]);document.documentElement.dataset.grain=C[i][2];$$('.cn').forEach(o=>o.textContent=C[i][0]);$$('.wood').forEach(e=>on(e,i));if(u)$('q-color').value=C[i][0]};
+$$('.wood').forEach(e=>sws(e,'w',i=>wood(i,1)));wood(5);
+// ---- 제품 ----
+const T0=['책상·테이블','의자·소파','수납','파티션·기타'],G=[[0,'책상','색상 13종에서 고르실 수 있습니다. 서랍과 유리는 별도입니다.','desk'],[0,'중역용','임원실에 놓는 책상과 회의 책상, 책장과 옷장입니다.','exec'],[0,'회의 책상','여럿이 둘러앉는 회의실용 책상입니다.','meet'],[0,'연수용 책상','교육장과 강의실에 줄지어 놓는 책상입니다.','train'],[0,'원탁','상담이나 소규모 회의에 쓰는 둥근 탁자입니다.','round'],[0,'식당 탁자','구내식당과 휴게실에 놓는 식탁입니다.','dine'],[0,'실험대','실험실에서 쓰는 작업대입니다.','lab'],[0,'제작 책상','원하는 크기에 맞춰 제작하는 책상입니다.','custom'],[1,'사무용 의자','책상과 함께 쓰는 바퀴 달린 의자입니다.','office'],[1,'중역 의자','등받이가 높고 푹신한 임원실용 의자입니다.','boss'],[1,'회의용 의자','회의실에 여러 개 놓고 쓰는 의자입니다.','meetc'],[1,'식당 의자','구내식당과 휴게실에 놓는 의자입니다.','dinec'],[1,'장의자','로비나 복도에 놓는 긴 의자입니다.','bench'],[1,'소파','응접실과 휴게 공간에 놓는 소파입니다.','sofa'],[2,'수납장','서류와 비품을 보관합니다. 번호키를 추가할 수 있습니다.','cabinet'],[2,'책상 서랍','책상 아래에 넣어 쓰는 서랍입니다.','drawer'],[2,'옷장','외투와 개인 물품을 보관하는 장입니다.','ward'],[2,'신발장','현관과 출입구에 놓는 신발 수납장입니다.','shoes'],[2,'제작장','공간 크기에 맞춰 제작하는 수납장입니다.','builtin'],[2,'철제 가구','철제로 만든 캐비닛과 사물함 종류입니다.','locker'],[3,'파티션','자리 배치에 맞춰 폭과 높이, 원단을 정합니다.','partit'],[3,'연설대','강당과 회의실에서 발표할 때 쓰는 단상입니다.','podium'],[3,'기타 가구','목록에 없는 가구도 문의해 주세요.','etc']];
+const TK=['cabinet','ward','shoes','builtin'],kind=k=>k==='exec'?'fix':k==='partit'?'part':TK.includes(k)?'two':WD.includes(k)?'wood':'none',OPT={part:'원단 112색, 유리 3가지',two:'몸통·문짝 색상 13종',wood:'색상 13종',none:'',fix:'색상 월낫'};
+const card=g=>`<article data-k="${g[0]}"><a href="#p-${g[3]}"><div class="pic">${pic(g[3])}</div><h3>${g[1]}</h3><p>${g[2]}</p><p class="opt">${{cabinet:'2단·3단·5단, 색상 13종',ward:'1인~6인, 색상 13종'}[g[3]]||OPT[kind(g[3])]}</p></a></article>`;
+$('gl').innerHTML=G.map(card).join('');$('best').innerHTML=['desk','exec','meet','office','cabinet','builtin','sofa','partit'].map(k=>card(G.find(g=>g[3]===k))).join('');
+const btns=(e,a,fn)=>{e.innerHTML=a.map(t=>`<button type="button">${t}</button>`).join('');[...e.children].forEach((b,i)=>b.onclick=()=>fn(i))};
+const filt=i=>{on($('gf'),i);[...$('gl').children].forEach(a=>a.hidden=i>0&&+a.dataset.k!==i-1)};
+btns($('gf'),['전체 '+G.length,...T0.map((t,i)=>t+' '+G.filter(g=>g[0]===i).length)],filt);filt(0);
+$$('.caselist').forEach(e=>e.innerHTML=[['단체 식탁과 의자','긴 식탁을 이어 놓아 여럿이 함께 식사할 수 있습니다. 팔걸이 의자도 같은 색으로 맞췄습니다.'],['블록 파티션','자리마다 블록 파티션을 두르고 책상과 서랍을 넣었습니다. 파티션에는 멀티탭을 달아 전원을 바로 쓸 수 있습니다.'],['교육장 접이식 책상과 의자','많은 인원이 교육받을 수 있도록 여러 줄로 놓았습니다. 쓰지 않을 때는 접어서 보관할 수 있습니다.']].map(([t,d],i)=>`<article class="case"><img src="c/${i+1}.webp" alt="${t}" loading="lazy"><h3 class="s">${t}</h3>${d&&`<p class="sm sub">${d}</p>`}</article>`).join(''));
+$('ck').innerHTML=T0.map((k,i)=>`<div><b>${k}</b>${[...G.filter(g=>g[0]===i).map(g=>g[1]),...[['상판 유리'],[],['수납장 번호키'],['파티션 유리']][i]].map((x,j)=>`<label><input type="checkbox" id="k${i}-${j}" value="${x}">${x}</label>`).join('')}</div>`).join('');
+const ask=(items,key,line,msg)=>{items.forEach(v=>{document.querySelector(`#ck input[value="${v}"]`).checked=true});if(line){const q=$('q-memo');q.value=[...q.value.split('\n').filter(l=>l.trim()&&!l.startsWith(key)),key+' '+line].join('\n');q.dispatchEvent(new Event('input',{bubbles:true}))}$('msg').textContent=msg;location.hash='contact'};
+// ---- 투톤 장 ----
+const pick2=()=>(cab()?`${cb.n}단 ${CK[cb.k]}, `:isW()?`${WR[wr.t][0]} ${wf()[0]}, `:'')+'몸통 '+C[two.b][0]+(nodoor()?'':', 문짝 '+C[two.d][0]);
+const T=['수납장','옷장','신발장','제작장'],Y=[[1,12],[1,4],[11,4],[0,7]],two={k:0,b:1,d:12};
+// 수납장: 단수별 높이와 만들 수 있는 형태. 그림은 q/c5.webp처럼 형태를 가로로, 바탕·몸통 2장·문짝 2장을 세로로 묶었다
+const CB={2:['825','od'],3:['1,190','ohd'],5:['1,900','ohdgf']},CK={o:'오픈',h:'반도어',d:'도어',g:'반유리',f:'유리'},cb={n:5,k:'h'},cab=()=>TK[two.k]==='cabinet',nodoor=()=>cab()&&'of'.includes(cb.k);
+const cabs=()=>{const [h,ks]=CB[cb.n],up=cb.n===5?'세':'한';if(!ks.includes(cb.k))cb.k='d';on($('cbn'),[2,3,5].indexOf(cb.n));btns($('cbk'),[...ks].map(k=>CK[k]),i=>{cb.k=ks[i];show();$('cbk').children[i].focus()});on($('cbk'),ks.indexOf(cb.k));
+$('cbm').textContent={o:'문 없이 열린 선반입니다.',h:`위쪽 ${up} 칸은 열려 있고 아래쪽 두 칸에 문이 달립니다.`,d:'전체에 문이 달립니다.',g:'5단 선택 사항입니다. 위쪽 세 칸은 유리문, 아래쪽 두 칸은 나무문입니다.',f:'5단 선택 사항입니다. 전체에 유리문이 달립니다.'}[cb.k]+` 크기 예시: 폭 800 × 깊이 ${cb.k==='o'?380:400} × 높이 ${h}mm`};
+// 옷장: 종류마다 [형태, 닫힌 그림(q/wa.webp), 폭, 깊이, 설명, 열린 그림]. 가운데 막대로 닫힌 모습과 열린 모습을 비교한다
+const WR=[['옷장',[['위쪽 선반','wa','500',400,'선반이 위에 있고, 그 아래에 앞으로 당겨 쓰는 옷걸이 레일이 달려 있습니다.','wa-o'],['아래쪽 선반','wa','500',400,'선반이 아래에 있고, 맨 위에 앞으로 당겨 쓰는 옷걸이 레일이 달려 있습니다.','wa-u']]],['락커장',[['1인','we','300',520,'문이 하나인 락커장입니다. 안쪽 위에 옷걸이 봉이 있습니다.','we-o'],['2인','wf','600 또는 800',520,'문이 두 개인 락커장입니다. 안쪽 위에 옷걸이 봉이 있습니다.','wf-o'],['3인','wg','900 또는 1200',520,'문이 세 개인 락커장입니다. 안쪽 위에 옷걸이 봉이 있습니다.','wg-o'],['2인 2단','wh','300',520,'위아래로 한 칸씩 두 사람이 씁니다. 칸마다 옷걸이 봉이 있습니다.','wh-o'],['4인 십자','wi','600 또는 800',520,'위아래 두 칸씩 네 사람이 씁니다. 칸마다 옷걸이 봉이 있습니다.','wi-o'],['6인 십자','wj','900 또는 1200',520,'위아래 세 칸씩 여섯 사람이 씁니다. 칸마다 옷걸이 봉이 있습니다.','wj-o']]]],wr={t:0,f:0},isW=()=>TK[two.k]==='ward',wf=()=>WR[wr.t][1][wr.f];
+const wards=()=>{const fs=WR[wr.t][1];on($('wbn'),wr.t);$('wbf').hidden=fs.length<2;btns($('wbk'),fs.map(f=>f[0]),i=>{wr.f=i;show();$('wbk').children[i].focus()});on($('wbk'),wr.f);const f=wf();$('wbm').textContent=`${f[4]} 크기 예시: 폭 ${f[2]} × 깊이 ${f[3]} × 높이 1,900mm`};
+// 그림 한 장(바탕, 몸통 2장, 문짝 2장이 세로로 묶인 것)을 겹쳐 쌓는다
+// 옷장은 닫힌 그림과 열린 그림(-o, -u)을 q/we2.webp처럼, 수납장은 CB의 형태 순서대로 q/c5.webp처럼 한 장에 가로로 나란히 두었다
+const lay=(n,N=5)=>{const w=/^w[a-j]/.test(n)&&n!=='wa-r',c=/^c\d/.test(n)?CB[n[1]][1]:'',s=w||c,k=c?c.length:w?n[1]==='a'?3:2:1,x=c?c.indexOf(n[2]):n.endsWith('-o')?1:n.endsWith('-u')?2:0,M=s?5:N;return ['','tb body wx','tb body gx','td door wx','td door gx'].slice(0,N).map((c,i)=>`<i class="${c}" style="background:url('q/${s?n.slice(0,2)+(w?2:''):n}.webp') ${k>1?x*100/(k-1):0}% ${i*100/(M-1)}%/${k*100}% ${M*100}%"></i>`).join('')};
+const cmp=(n,o,r)=>`${lay(n)}<div class="op">${lay(o)}${r?`<div class="rl"><div>${lay('wa-r')}</div><p>당겨 쓰는 옷걸이 레일</p></div>`:''}</div><div class="bl"><svg viewBox="0 0 46 46" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 15l-8 8 8 8M29 15l8 8-8 8"/></svg></div><span class="l">닫힌 모습</span><span class="r">열린 모습</span><input type="range" id="c-door" min="0" max="100" step="0.5" value="${wx}" aria-label="닫힌 모습과 열린 모습 비교 막대">`;
+let wx=46;const wset=v=>{wx=v;$('st').style.setProperty('--x',v+'%')};wset(wx);$('st').oninput=e=>wset(+e.target.value);
+$('st').addEventListener('pointermove',e=>{const b=$('c-door');if(!b||e.pointerType!=='mouse')return;const r=$('st').getBoundingClientRect();wset(b.value=Math.max(0,Math.min(100,(e.clientX-r.left)/r.width*100)))});
+const show=()=>{const w0=isW();$('wbx').hidden=!w0;if(w0)wards();const c0=cab();$('cbx').hidden=!c0;if(c0)cabs();$$('.dr').forEach(e=>e.hidden=nodoor());const b=C[two.b],d=C[two.d],n=c0?'c'+cb.n+cb.k:w0?wf()[1]:TK[two.k];mx('tmb',b[1]);mx('tmd',d[1]);
+const nk=w0?wf()[5]:n;$('st').setAttribute('role',w0?'group':'img');if($('st').dataset.n!==nk){$('st').dataset.n=nk;$('st').innerHTML=w0?cmp(n,nk,!wr.t):c0?lay(n,nodoor()?3:5):lay(n+'5')}
+[['body',b],['door',d]].slice(0,nodoor()?1:2).forEach(([p,c])=>{const q=(k,f)=>$('st').querySelectorAll(`.${p}.${k}`).forEach(f);q('wx',w=>{w.style.visibility=c[2]<1?'':'hidden'});q('gx',g=>{g.style.visibility=c[2]>0?'':'hidden';g.style.opacity=c[2]})});
+$('st').setAttribute('aria-label',T[two.k]+', '+pick2());$('bn').textContent=C[two.b][0];$('dn').textContent=C[two.d][0];on($('tp'),Y.findIndex(y=>y[0]===two.b&&y[1]===two.d));on($('sb'),two.b);on($('sd'),two.d)};
+btns($('tp'),Y.map(([b,d])=>C[b][0]+' + '+C[d][0]),i=>{[two.b,two.d]=Y[i];show()});sws($('sb'),'b',i=>{two.b=i;show()});sws($('sd'),'d',i=>{two.d=i;show()});btns($('cbn'),['2단','3단','5단'],i=>{cb.n=[2,3,5][i];show()});btns($('wbn'),WR.map(w=>w[0]),i=>{wr.t=i;wr.f=0;show()});show();
+// ---- 파티션: 시리즈, 추가 금액 여부, "번호 이름 색" ----
+const F=[['PO-300',0,'PO-301 아이보리 e8e4d5,PO-302 그레이베이지 c4bbb0,PO-303 베이지 e1ccae,PO-304 연핑크 d1aca1,PO-305 살구베이지 cbb099,PO-306 연노랑주황 dfc299,PO-307 자주핑크 ab8087,PO-308 진회색 6c6c6e,PO-309 민트 9cb1ad,PO-310 하늘파랑 909aab,PO-311 청회색 868e9b,PO-312 청록 6d7d7e,PO-313 파랑 6d778d,PO-314 네이비 4c5266'],
+['PW-500',0,'PW-501 민트 94bab5,PW-502 회색 a0a1a4,PW-503 연회색 cdcdc9,PW-504 청회색+주황결 aca2ac,PW-505 청록파랑 8ba2ae,PW-506 주황빨강 cb897c,PW-507 연청보라 a2a6b3,PW-508 살구 ccae9f,PW-509 진청 74818e,PW-510 그레이베이지 ada4a0'],
+['PX-200',0,'PX-201 회색 98928d,PX-202 살구 a79181,PX-203 연주황 c4b28e,PX-204 진녹청 5e726e,PX-205 아이보리 cac9c0,PX-206 연회색 bcbbb7,PX-207 하늘 99b4c2,PX-208 남청 636979,PX-209 연회색 c4c4c3,PX-210 진회색 7a7a78,PX-211 연두 aab289,PX-212 올리브진녹 646a4d'],
+['PN-700',0,'PN-713 베이지 c2b196,PN-716 연회색 bcbdb8,PN-717 회색 999b9e,PN-718 청회색 8491a1,PN-721 팥분홍 9f7370,PN-725 청록 6e8a8d,PN-727 진청 616d81'],
+['PG-900',1,'PG-901 연회베이지 adac9f,PG-902 파랑 899198,PG-903 베이지 a8a390,PG-904 회녹 8d948e,PG-905 연노랑베이지 aeaa9a,PG-906 연회색 a6a7a5,PG-907 자갈색 81736f,PG-908 청색 767f88,PG-909 황갈색 91806f,PG-910 회녹색 6b7065,PG-911 갈색 7a7064,PG-912 남청 596069'],
+['PG-100',1,'PG-101 연청보라 717993,PG-102 아이보리베이지 cbbdac,PG-103 겨자 c48847,PG-104 주황 e1773b,PG-105 파랑 374970,PG-106 살구핑크 bfa295,PG-107 진청록 506e73,PG-108 녹색 789484,PG-109 진남색 24305b,PG-111 회색 777775,PG-114 적갈 945d58,PG-116 검정 16171a,PG-118 진회갈 61605f,PG-120 연두 9aaa63'],
+['PG-10',1,'PG-11 연회색 c4c4bf,PG-12 회색 a2a3a5,PG-13 연두 afc55a,PG-14 녹색 759451,PG-15 연보라 9b8cba,PG-16 진보라 554776,PG-17 분홍 d08ca2,PG-18 주황 d77649,PG-19 와인 6d2d2e,PG-20 아이보리 cdcbc3,PG-21 황갈 a1744d,PG-22 갈색 533a33,PG-23 연하늘 a1b1bf,PG-24 파랑 376da2,PG-25 진남색 181a28'],
+['PG-600',1,'PG-601 아이보리베이지 c8bfb2,PG-602 회베이지 b8b1ac,PG-603 연회색 bcbcb8,PG-604 베이지회색 b6b1aa,PG-607 청회색 9ca1a5,PG-608 갈회색 9f9488,PG-609 연회색_혼합 a19f9b,PG-610 분홍베이지 af9f9a,PG-611 청회_혼합 8a9094,PG-613 회색 8c8a87,PG-615 연파랑 88949f'],
+['PI-100',1,'PI-101 연회색 c9c8c8,PI-102 아이보리 d5d2c6,PI-103 적갈 7f3631,PI-104 연한_하늘색 bdd0dc,PI-107 연카키 a1a18a,PI-108 겨자 bea469,PI-109 자주 89406a,PI-111 회색 a4a9ab,PI-112 베이지 b7af9a,PI-114 검회색 44464b,PI-117 진카키 6f705d,PI-118 주황갈 ad7d4b,PI-121 진회색 57595c,PI-122 갈베이지 a4907c,PI-124 파랑 456782,PI-127 녹색 737852,PI-128 진주황 9b6a46']].map(([n,f,s])=>[n,f,s.split(',').map(x=>{const [a,b,c]=x.split(' ');return [a,b.replace('_',' '),'#'+c]})]);
+$('chips').innerHTML=F.flatMap(f=>f[2]).filter((_,i)=>i%3.5<1).slice(0,32).map(x=>`<i style="background:${x[2]}"></i>`).join('');
+const GL=['유리 없음','투명 유리','미스트 유리'],PL=['위아래 모두','위쪽만','아래쪽만'],fb={s:0,p:0,g:0,u:[0,0],l:[0,13]},get=([s,i])=>F[s][2][i];
+// 원단 사진: f/all.webp 한 장에 가로 4칸, F의 시리즈 순서대로 세로로 이어 붙였다 (모두 31줄)
+const FO=F.map((_,s)=>F.slice(0,s).reduce((a,f)=>a+Math.ceil(f[2].length/4),0)),cut=([s,i])=>`background-image:url('f/all.webp');background-position:${i%4*100/3}% ${(FO[s]+(i>>2))*100/30}%`;
+// 파티션 그림 열한 가지를 f/st.webp에 이 순서대로 세로로 묶었다
+const FT='room up lo wood-w wood-g clear mist g-up g-lo g-wood-w g-wood-g'.split(' '),fi=(n,c='')=>`<i class="${c}" style="background:url('f/st.webp') 0 ${FT.indexOf(n)*10}%/100% 1100%"></i>`;
+const stage=()=>{const g=['','clear','mist'][fb.g],k=g?'g-':'';$('fs').innerHTML=fi(g||'room')+fi(k+'up','tu')+fi(k+'lo','tl')+fi(k+'wood-w','w wd')+fi(k+'wood-g','w gn')};stage();
+const part=()=>{const u=get(fb.u),l=get(fb.l),g=fb.g;mx('tmu',u[2]);mx('tml',l[2]);
+$('fs').setAttribute('aria-label',`파티션, ${GL[g]}, 위쪽 ${u[0]} ${u[1]}, 아래쪽 ${l[0]} ${l[1]}`);
+$('fn').innerHTML=[['위쪽',fb.u],['아래쪽',fb.l]].map(([n,a])=>`<div><i style="${cut(a)}"></i><b>${n} ${get(a)[0]}</b><span class="cap">${get(a)[1]}, <span class="${F[a[0]][1]?'fee':'ok'}">추가 금액 ${F[a[0]][1]?'있음':'없음'}</span></span></div>`).join('');
+$('gn').textContent=['유리를 넣으시면 추가 금액이 있습니다.','투명 유리는 뒤가 그대로 보입니다. 추가 금액이 있습니다.','미스트 유리는 뒤가 뿌옇게 비칩니다. 추가 금액이 있습니다.'][g];
+on($('fg'),g);on($('fp'),fb.p);$$('#f0 button,#f1 button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.s===fb.s));
+[...$('fl').children].forEach((b,i)=>b.setAttribute('aria-pressed',[fb.p!==2&&fb.u,fb.p!==1&&fb.l].some(a=>a&&a[0]===fb.s&&a[1]===i)))};
+const list=()=>{$('fl').innerHTML=F[fb.s][2].map((x,i)=>`<button type="button" title="${x[1]}" aria-label="${x[0]} ${x[1]}"><i style="${cut([fb.s,i])}"></i>${x[0]}</button>`).join('');[...$('fl').children].forEach((b,i)=>b.onclick=()=>{if(fb.p!==2)fb.u=[fb.s,i];if(fb.p!==1)fb.l=[fb.s,i];part()});part()};
+for(const k of [0,1])$('f'+k).innerHTML=F.map((f,i)=>f[1]===k?`<button type="button" data-s="${i}">${f[0]} (${f[2].length}색)</button>`:'').join('');
+$$('#f0 button,#f1 button').forEach(b=>b.onclick=()=>{fb.s=+b.dataset.s;list()});
+btns($('fg'),GL,i=>{fb.g=i;stage();part()});btns($('fp'),PL,i=>{fb.p=i;part()});list();
+// ---- 제품 상세 ----
+let cur=G[0];
+// 제품별 실제 사진: 시리즈 이름, 사진 폴더, 장수, 안내 (시리즈를 더 넣으려면 한 줄씩 추가)
+const SR={cabinet:[['5단장','v1',15,''],['3단장','v2',10,''],['2단장','v3',8,'']],ward:[['옷장','wd',8,''],['락커장','lk',16,'']],locker:[['철제 캐비닛','st',12,''],['철제 락커','sl',8,''],['철제 신발장','ss',3,'']],partit:[['원톤 파티션','pt',19,''],['투톤 파티션','pu',13,''],['우드 파티션','pw',13,''],['유리 파티션','gp',5,''],['30T 파티션','bp',20,''],['스크린 파티션','sp',9,'책상 위에 올려서 거는 파티션입니다.']],sofa:[['기성 소파','s2',20,''],['제작 소파','s3',9,'주문을 받아 제작하는 품목이라 반품과 교환이 되지 않습니다.'],['소파 탁자','s4',7,'소파 앞에 놓는 탁자입니다.']],dinec:[['탁자용','g1',20,''],['바 테이블용','y1',10,'']],dine:[['백색 다리 탁자','n1',7,''],['블랙 다리 탁자','n2',16,''],['바 테이블','n3',5,'']],round:[['멜론 원탁','r1',5,''],['퍼즐 원탁','r2',8,''],['기타 원탁','r3',8,'']],train:[['절탁자','t1',9,''],['Y형 연수용','t3',16,''],['포밍 연수용','t4',4,''],['SM 연수용','t5',9,'']],meet:[['멜론 회의 책상','m2',12,'콘크리트 색상은 기성품입니다.'],['말굽 회의 책상','m3',7,'상판 가운데에 보강대가 들어가서 상판에 멀티탭을 설치할 수 없습니다.'],['포밍 회의 책상','m4',5,''],['오리발 회의 책상','m5',4,''],['삼각 회의 책상','m7',4,''],['기타 회의 책상','m6',19,'']],desk:[['멜론 책상','d',9,'콘크리트 색상은 기성품입니다.'],['탑 책상','d2',4,''],['랑 책상','d3',6,''],['퍼즐 책상','d4',7,''],['기타 책상','d5',7,'']],exec:[['중역 책상','e1',12,'사진 속 다른 색상은 문의해 주세요.'],['회의 책상','m1',13,'사진 속 다른 색상은 문의해 주세요.'],['책장과 옷장','k1',8,'사진 속 다른 색상은 문의해 주세요.']]};
+// 책장: 시리즈 한 권을 누르면 뽑히면서 아래로 사진이 펼쳐진다
+let sv=[],so=-1;
+const pull=i=>{so=so===i?-1:i;[...$('shl').querySelectorAll('.book')].forEach((b,j)=>b.setAttribute('aria-expanded',j===so));const p=$('pull');if(so<0){p.classList.remove('on');p.querySelector('video')?.pause();return}
+const [a,f,c,m]=sv[so];p.firstElementChild.innerHTML=`<div class="ph"><h3>${a}</h3><button type="button" data-x>닫기</button></div>${m&&`<p class="sm sub">${m}</p>`}<div class="gv"></div>`;gal(p.querySelector('.gv'),f,c,a);p.classList.add('on')};
+// covers16.webp 안의 표지 순서. 책을 더하면 그림과 이 목록, .book em의 4300%(권수×100)를 같이 바꾼다
+const CV='n1 n2 n3 r1 r2 r3 t1 t3 t4 t5 m2 m3 m4 m5 m7 m6 d d2 d3 d4 d5 e1 m1 k1 g1 y1 s2 s3 s4 v1 v2 v3 wd lk st sl ss pt pu pw gp bp sp'.split(' ');
+const shelf=sr=>{sv=sr;so=-1;$('shl').innerHTML=`<div class="shelf">${sr.map(([a,f,c])=>`<button type="button" class="book" aria-expanded="false" aria-controls="pull"><span><i></i><em style="background-position:50% ${CV.indexOf(f)*100/(CV.length-1)}%"></em><b>${a}<small>${VD[f]?`영상·사진 ${VD[f][1]+c}개`:`사진 ${c}장`}</small></b></span></button>`).join('')}</div><div class="pull" id="pull"><div></div></div>`};
+$('shl').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.closest('.gal')){if(b.dataset.g)gshow(gi+ +b.dataset.g);else if(b.dataset.n)gshow(+b.dataset.n);else if(b.closest('.vi')){const v=b.querySelector('video');v.paused?v.play():v.pause()}else{const m=b.firstElementChild,z=$('zoom');z.firstChild.src=m.src;z.firstChild.alt=m.alt;z.showModal()}return}if(b.className==='book'){pull([...b.parentNode.children].indexOf(b));return}if('x' in b.dataset){const k=so;pull(so);$('shl').querySelectorAll('.book')[k].focus()}};
+// 책장 없이 사진을 바로 보여 주는 제품: 사진 폴더, 장수. 큰 사진과 작은 사진 줄(gal)은 책장에서 책을 펼칠 때도 같이 쓴다
+const GV={lab:['l1',15],custom:['j1',13],office:['o1',16],boss:['b1',20],meetc:['c1',17],bench:['i1',7],drawer:['dw',11],shoes:['sh',14],builtin:['bu',17],podium:['pd',15],etc:['et',19]};let gi=0,gd=0,gv;
+// 사진 사이에 나오는 소리 없는 영상: 폴더마다 [앞에 놓이는 사진 수, 영상 개수], 파일은 폴더/v1.mp4부터. 작은 그림은 th/제품.webp에서 그 책의 사진 아래에 이어 붙였다
+const VD={wd:[0,4],bu:[2,1]},VB={},vplay=async(v,f,i)=>{const k=`${f}/v${i+1}.mp4`;v.removeAttribute('src');v.load();try{VB[k]=k}catch{return}if(v.isConnected&&gv[0]===f&&gi===i+VD[f][0]){v.src=VB[k];v.muted=true;if(!still)v.play().catch(()=>{})}};
+// 사진을 여러 장씩 세로로 이어 붙인 폴더: [한 장에 묶은 수, 사진마다 가로x세로]. 파일은 pk/폴더-1.webp부터이고, 볼 때 한 장씩 잘라 쓴다
+const PK={},PB={};let ps=['',0];
+const pho=(f,k)=>{if(!PK[f])return `${f}/${k}.webp`;return PB[f+k]=PB[f+k]||(async()=>{const [n,l]=PK[f],d=l.split(' ').map(x=>x.split('x').map(Number)),a=k-1-(k-1)%n,u=`pk/${f}-${a/n+1}.webp`;if(ps[0]!==u)ps=[u,fetch(u).then(r=>r.blob()).then(createImageBitmap)];const m=await ps[1],c=document.createElement('canvas');[c.width,c.height]=d[k-1];c.getContext('2d').drawImage(m,0,-d.slice(a,k-1).reduce((s,x)=>s+x[1],0));return URL.createObjectURL(await new Promise(r=>c.toBlob(r,'image/jpeg',.92)))})().catch(()=>{delete PB[f+k];ps=['',0];return ''})};
+const gshow=(i,mv=1)=>{const [f,c,a]=gv,[p,n]=VD[f]||[0,0],q=$('shl').querySelector('.gal'),g=q.querySelector('.big img'),t=q.querySelector('.gt'),v=q.querySelector('video');gi=(i+c)%c;const vi=gi>=p&&gi<p+n,k=gi<p?gi+1:gi-n+1,at=gi;q.querySelector('.gw').classList.toggle('vi',vi);q.querySelector('.big').setAttribute('aria-label',vi?'영상 재생 또는 멈춤':'사진 크게 보기');if(vi)vplay(v,f,gi-p);else{v.pause();const u=pho(f,k),put=s=>{if(s&&gi===at&&g.isConnected)g.src=q.querySelector('.mg img').src=s};u.then?u.then(put):put(u);g.alt=`${a} 설치 사진 ${k}`}q.querySelector('b').textContent=!n?`${gi+1} / ${c}`:vi?`영상 ${gi-p+1} / ${n}`:`사진 ${k} / ${c-n}`;[...t.children].forEach((b,j)=>b.setAttribute('aria-pressed',j===gi));const b=t.children[gi];if(mv)t.scrollTo({left:b.offsetLeft-t.offsetLeft-(t.clientWidth-b.offsetWidth)/2,behavior:'smooth'})};
+// 작은 사진: 책장 제품은 th/제품.webp 한 장에 책마다 한 줄(가로)씩, 책장이 없는 제품은 th/gv5.webp 한 장에 GV 순서대로 묶었다
+const thumb=(f,c,i)=>{const [k,v]=Object.entries(SR).find(([,v])=>v.some(b=>b[1]===f))||['gv5',Object.values(GV).map(g=>['',...g])],n=v.length,[p,m]=VD[f]||[0,0],R=Math.max(...v.map(b=>b[2]+(VD[b[1]]||[0,0])[1]));if(i>=p)i=i<p+m?i-p+c-m:i-m;return `background-image:url('th/${k}.webp');background-size:${n*100}% auto;background-position:${v.findIndex(b=>b[1]===f)*100/(n-1||1)}% ${i*100/(R-1)}%`};
+const gal=(e,f,c,a)=>{const [vp,n]=VD[f]||[0,0],iv=i=>i>=vp&&i<vp+n;c+=n;gv=[f,c,a];const ar=(d,l,p)=>`<button type="button" data-g="${d}" aria-label="${l}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${p}"/></svg></button>`;e.innerHTML=`<div class="gal"><div class="gw"><button type="button" class="big" aria-label="사진 크게 보기"><img alt=""><i></i><video muted loop playsinline></video></button><div class="mg" aria-hidden="true"><p><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-linecap="round"><circle cx="16" cy="16" r="11" stroke-width="3"/><path d="M24 24l11 11" stroke-width="4.5"/><path d="M16 11v10M11 16h10" stroke-width="2.4"/></svg>사진 위에 마우스를 올리면<br>이곳에 크게 보입니다</p><img alt=""></div></div><div class="gb"><b aria-live="polite"></b>${ar(-1,'이전 사진','M15 5l-7 7 7 7')}${ar(1,'다음 사진','M9 5l7 7-7 7')}</div><div class="gt">${Array.from({length:c},(_,i)=>`<button type="button"${iv(i)?' class="pv"':''} data-n="${i}" aria-label="${iv(i)?`영상 ${i-vp+1}`:`사진 ${i<vp?i+1:i+1-n}`} 보기"><em style="${thumb(f,c,i)}"></em></button>`).join('')}</div></div>`;gshow(0,0);
+const p=$('shl').querySelector('.big');p.onpointerdown=e=>{gd=e.clientX};p.ontouchend=e=>{const d=e.changedTouches[0].clientX-gd;if(Math.abs(d)>40){e.preventDefault();gshow(gi+(d<0?1:-1))}};
+// 돋보기: 오른쪽 여백에 두 배로 보여 주고, 여백이 없는 좁은 창에서는 사진 안에서 확대한다
+const z=2,lens=p.querySelector('i'),im0=p.querySelector('img'),mg=$('shl').querySelector('.mg'),mi=mg.querySelector('img');
+p.onpointermove=e=>{if(e.pointerType!=='mouse'||p.closest('.vi'))return;const r=p.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;if(!mg.offsetWidth){im0.style.transformOrigin=`${x/r.width*100}% ${y/r.height*100}%`;im0.style.transform=`scale(${z})`;return}
+const w=mg.clientWidth/z,h=mg.clientHeight/z,l=Math.max(0,Math.min(r.width-w,x-w/2)),t=Math.max(0,Math.min(r.height-h,y-h/2));mg.classList.add('on');mi.style.cssText=`width:${r.width*z}px;left:${-l*z}px;top:${-t*z}px`;lens.style.cssText=`display:block;width:${w}px;height:${h}px;left:${l}px;top:${t}px`};
+p.onpointerleave=()=>{mg.classList.remove('on');lens.style.display='none';im0.style.transform=''}};
+const NO={glass:'책상 상판 위에 까는 유리는 별도 구매입니다.',made:'주문을 받아 제작하는 품목이라 반품과 교환이 되지 않습니다.',wood:'기성품에 없는 색상을 고르시면 추가 금액이 있습니다. 기성품 색상은 제품마다 다릅니다.',key:'번호키를 추가할 수 있습니다.',mirror:'락커장 안쪽 선반과 옷장·락커장 거울은 별도이며 추가 금액이 있습니다.'};
+const item=g=>{cur=g;const [c,n,d,k]=g,t=kind(k);const sr=SR[k]||[];$('shots').hidden=!sr.length&&!GV[k];$('shd').textContent=GV[k]?'아래 작은 사진을 누르면 크게 보실 수 있습니다.':'책장에서 책을 누르면 사진이 펼쳐집니다.';if(GV[k])gal($('shl'),...GV[k],n);else shelf(sr);
+$$('[data-o]').forEach(e=>e.hidden=!(e.dataset.o===t||e.dataset.o==='one'&&['wood','none','fix'].includes(t)));
+$('pk').textContent=T0[c];$('pn').textContent=n;$('pd').textContent=d;$('ps').innerHTML=pic(k);$('ps').setAttribute('aria-label',n+' 예시 그림');
+if(t==='two'){two.k=TK.indexOf(k);show()}
+const m=[];if(['custom','builtin','partit'].includes(k))m.push(NO.made);if(t==='wood'||t==='two')m.push(NO.wood);if(['desk','exec','meet','train','custom'].includes(k))m.push(NO.glass);if(k==='cabinet')m.push(NO.key);if(k==='ward')m.push(NO.mirror);
+if(t==='part')m.push('멀티탭이나 자석 철판을 부착하실 수 있으며 추가 금액이 있습니다.','코너, 마감, 사각기둥은 별도 부품이며 추가 비용이 있습니다.');
+m.push(t==='part'?'화면 색은 실제 원단과 조금 다를 수 있습니다. 매장에서 견본으로 확인해 주세요.':'그림은 예시이며 실제 제품과 다를 수 있습니다.');
+$('pt').innerHTML=m.map(x=>`<li>${x}</li>`).join('');
+$('rel').innerHTML=G.filter(x=>x[0]===c&&x!==g).slice(0,4).map(card).join('')};
+$('pgo').onclick=()=>{const [,n,,k]=cur,t=kind(k),f=a=>get(a)[0]+' '+get(a)[1];let l='';
+if(t==='wood')l=$$('.cn')[0].textContent;if(t==='fix')l='월낫';if(t==='two')l=pick2();
+if(t==='part'){l=`위쪽 ${f(fb.u)}, 아래쪽 ${f(fb.l)}${fb.g?', '+GL[fb.g]:''}`;document.querySelector('#ck input[value="파티션 유리"]').checked=fb.g>0}
+ask([n],n+':',l,l?n+'에서 고른 내용을 요청 칸에 적어 두었습니다.':'필요한 품목에 '+n+' 항목을 체크해 두었습니다.')};
+// ---- 문의 ----
+$('f').onsubmit=async e=>{e.preventDefault();const v=i=>$(i).value.trim()||'미기재',k=$$('#ck input:checked').map(x=>x.value).join(', ')||'미기재',o=$('out');
+o.value=`[동양 M&F 견적 문의]\n이름/회사: ${v('q-name')}\n연락처: ${v('q-tel')}\n설치장소: ${v('q-place')}\n품목: ${k}\n색상: ${v('q-color')}\n요청: ${v('q-memo')}`;$('ow').hidden=$('snd').hidden=false;const m=encodeURIComponent(o.value);$('sms').href='sms:01081810711?&body='+m;$('mail').href='mailto:hanara2009@hanmail.net?subject='+encodeURIComponent('[견적 문의] '+v('q-name'))+'&body='+m;
+let t='복사했습니다. ';try{await navigator.clipboard.writeText(o.value)}catch{o.select();t='아래 내용을 직접 복사해 주세요. '}$('msg').textContent=t+'문자 010-8181-0711 또는 메일 hanara2009@hanmail.net 으로 보내 주세요.';$('msg').scrollIntoView({block:'center'})};
+// ---- 첫 화면 사진 슬라이드: 양쪽 끝에 사진을 두 장씩 더 두어 이어지게 한다 ----
+const SL=['중역 책상과 회의 책상','U자형 회의 책상','대형 회의 책상','단체 식탁과 의자','연수용 책상','사무실 파티션과 책상','응접실 소파','개인 사물함 제작','유리 장식장 제작'],su=$('slu'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const N=SL.length;su.innerHTML=[N-2,N-1,...SL.keys(),0,1].map((k,i)=>{const n=k+1;return `<li${i<2||i>N+1?' aria-hidden="true"':''}><img src="s/${n}w.webp" alt="${SL[k]}"${i>0&&i<4?'':' loading="lazy"'}></li>`}).join('');
+let si=0,hold=false,stop=still,seen=true,st0;
+const pos=i=>{const e=su.children[i+2];return e.offsetLeft-(su.clientWidth-e.offsetWidth)/2},sgo=(i,b)=>su.scrollTo({left:pos(i),behavior:b||(still?'instant':'smooth')}),sname=()=>{$('sln').textContent=SL[(si+N)%N];[...su.children].forEach((e,i)=>e.classList.toggle('on',(i-2-si)%N===0))},wrap=()=>{if(si>=N||si<0){si=(si+N)%N;sgo(si,'instant');sname()}};sname();
+const sbtn=()=>{$('sls').setAttribute('aria-pressed',stop);$('sls').setAttribute('aria-label',stop?'자동 넘김 시작':'자동 넘김 멈추기')};sbtn();
+su.addEventListener('scroll',()=>{if(!su.clientWidth)return;si=Math.max(-2,Math.min(N+1,Math.round((su.scrollLeft-pos(0))/(pos(1)-pos(0)))));sname();clearTimeout(st0);st0=setTimeout(wrap,160)},{passive:true});
+const step=d=>{if(!su.clientWidth)return;wrap();sgo(si+d)};
+let sT;const auto=()=>{clearInterval(sT);sT=setInterval(()=>{if(!stop&&!hold&&seen&&!document.hidden)step(1)},4500)};auto();
+$('slp').onclick=()=>{step(-1);auto()};$('slx').onclick=()=>{step(1);auto()};$('sls').onclick=()=>{stop=!stop;sbtn();auto()};
+su.onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();step(d);auto()}};
+su.addEventListener('pointerdown',()=>{hold=true});for(const x of ['pointerup','pointercancel'])addEventListener(x,()=>{if(hold){hold=false;auto()}});
+const sio=new IntersectionObserver(e=>{seen=e[0].isIntersecting});sio.observe($('sl'));const sro=new ResizeObserver(()=>{if(su.clientWidth)sgo(si,'instant')});sro.observe(su);
+// ---- 회사 소개: 작업 사진 슬라이드 ----
+{const A=['납품할 가구 준비','현장에 내린 수납장','책상 조립','사무실 설치 작업','책상 조립','맞춤 도면'],n=A.length,u=$('wku'),q=matchMedia('(prefers-reduced-motion:reduce)').matches;let i=0,off=q,see=false,T,E;
+u.innerHTML=[...A,A[0]].map((t,k)=>`<li${k===n?' aria-hidden="true"':''}><img src="${k%n>4?'c/4':'w/'+(k%n+1)}.webp" alt="${t}" loading="lazy"></li>`).join('');
+const go=(k,b)=>u.scrollTo({left:k*u.clientWidth,behavior:b||(q?'instant':'smooth')}),nm=()=>{$('wkn').textContent=A[i%n]},wr=()=>{if(i>=n){i=0;go(0,'instant');nm()}},mv=d=>{if(!u.clientWidth)return;wr();if(d<0&&!i){i=n;go(n,'instant')}go(i+d)},run=()=>{clearInterval(T);T=setInterval(()=>{if(!off&&see&&!document.hidden)mv(1)},4000)};
+u.addEventListener('scroll',()=>{if(!u.clientWidth)return;i=Math.round(u.scrollLeft/u.clientWidth);nm();clearTimeout(E);E=setTimeout(wr,160)},{passive:true});
+$('wkp').onclick=()=>{mv(-1);run()};$('wkx').onclick=()=>{mv(1);run()};$('wks').onclick=()=>{off=!off;$('wks').setAttribute('aria-pressed',off);run()};$('wks').setAttribute('aria-pressed',off);
+u.onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();mv(d);run()}};
+const io=new IntersectionObserver(e=>{see=e[0].isIntersecting});io.observe($('wk'));const ro=new ResizeObserver(()=>{if(u.clientWidth)go(i,'instant')});ro.observe(u);nm();run()}
+// ---- 설치 전후 비교: 마우스를 움직이거나 손가락으로 밀면 막대가 따라온다 ----
+{const e=$('ba'),b=$('bar'),set=v=>{e.style.setProperty('--x',v+'%')};b.oninput=()=>set(b.value);e.addEventListener('pointermove',m=>{if(m.pointerType!=='mouse')return;const r=e.getBoundingClientRect(),v=Math.max(0,Math.min(100,(m.clientX-r.left)/r.width*100));b.value=v;set(v)});
+// 전, 후 사진 짝. 셋째 값이 1이면 전 사진을 위쪽 기준으로 자른다
+const P=[['b1','a1',0],['6','7',1],['b2','a2',0]],[af,be]=e.querySelectorAll('img');let k=0;const to=d=>{k=(k+d+P.length)%P.length;be.src=`w/${P[k][0]}.webp`;af.src=`w/${P[k][1]}.webp`;be.classList.toggle('top',!!P[k][2]);$('bac').textContent=`${k+1} / ${P.length}`;b.value=50;set(50)};$('bap').onclick=()=>to(-1);$('bax').onclick=()=>to(1)}
+// ---- 납품 사례 사진: 누르면 크게 ----
+{const z=document.createElement('dialog');z.id='zoom';z.innerHTML='<img alt="">';document.body.append(z);z.onclick=()=>z.close();const open=t=>{const m=z.firstChild;m.src=t.src;m.alt=t.alt;z.showModal()};$$('.case img,.wk img[src="c/4.webp"]').forEach(m=>{m.tabIndex=0;m.setAttribute('role','button');m.setAttribute('aria-label',m.alt+' 크게 보기');m.onclick=()=>open(m);m.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(m)}}})}
+// ---- 화면 전환 ----
+let last='',listY=0,layOn=false;
+// 레이아웃 미리보기는 layout.js에 따로 있고, 처음 열 때 한 번만 불러온다
+const openLayout=()=>{if(layOn)return;layOn=true;const s=document.createElement('script');s.src='layout.js';s.onload=()=>window.layoutTool($('lay'),(items,line)=>ask(items,'배치:',line,'배치한 가구를 요청 칸에 적어 두었습니다.'));s.onerror=()=>{layOn=false;s.remove();$('lay').textContent='불러오지 못했습니다. 새로고침한 뒤 다시 열어 주세요.'};document.body.append(s)};
+document.addEventListener('click',e=>{if(e.target.closest('#gl a'))listY=scrollY});
+const route=e=>{let h=location.hash.slice(1);if(h==='partition')h='p-partit';const g=h.startsWith('p-')&&G.find(x=>x[3]===h.slice(2)),v=g?'item':h==='item'?'products':h,ok=$$('[data-v]').some(x=>x.dataset.v===v)?v:'home';if(g)item(g);
+$$('[data-v]').forEach(x=>x.hidden=x.dataset.v!==ok);if(ok==='layout')openLayout();const nav=g?(g[3]==='partit'?'#p-partit':'#products'):'#'+ok;$$('nav a').forEach(a=>a.hash===nav?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+if(e){document.querySelector('main').focus({preventScroll:true});scrollTo(0,ok==='products'&&last==='item'?listY:0)}last=ok};
+addEventListener('hashchange',route);route();
+// ---- 모바일 메뉴 ----
+const hd=document.querySelector('header'),mb=$('mb'),menu=v=>{hd.classList.toggle('open',v);mb.setAttribute('aria-expanded',v);mb.setAttribute('aria-label',v?'메뉴 닫기':'메뉴 열기')};
+mb.onclick=()=>menu(!hd.classList.contains('open'));
+document.addEventListener('click',e=>{if(!hd.contains(e.target)||e.target.closest('nav a,.logo'))menu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&hd.classList.contains('open')){menu(false);mb.focus()}});
+}</script>
+</body></html>
