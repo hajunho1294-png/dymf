@@ -82,6 +82,9 @@ nav a{min-height:52px;padding:0;border-bottom:1px solid var(--line);font-size:va
 <section class="band pick"><div class="in"><p class="now"><span>지금 보는 색상</span><output class="cn"></output></p><div class="sw wood" role="group" aria-label="가구 색상"></div><p class="cap sub" style="margin-top:12px">화면 색은 실제 샘플과 다를 수 있어요. 매장에서 샘플로 확인해 주세요.</p></div></section>
 <style>
 .goods a{color:inherit;text-decoration:none;display:block}.goods a:hover h3{text-decoration:underline;text-underline-offset:4px}.goods .opt{color:var(--or-text);font-size:var(--fs-caption);font-weight:700;margin-top:4px}
+.ct{margin:24px 0 18px}.ct button{min-width:104px}.ct small{font-size:var(--fs-caption);font-weight:600;margin-left:6px;opacity:.75}
+.cbar{position:sticky;top:var(--hh,69px);z-index:4;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 24px;align-items:center;margin:0 calc(50% - 50vw) 16px;padding:10px max(5vw,16px,calc(50vw - 620px));background:var(--bg);border-block:1px solid var(--line)}.cbar p{font-weight:700;min-width:170px}.cbar output{color:var(--or-text);font-weight:800;margin-left:10px}.cbar .sw{grid-template-columns:repeat(13,minmax(0,1fr));padding:4px}.cbar .sw button{height:44px}#gd{margin-bottom:22px}
+@media(max-width:900px){.cbar{grid-template-columns:minmax(0,1fr)}.cbar .sw{display:flex;gap:9px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:4px 16px 6px}.cbar .sw::-webkit-scrollbar{display:none}.cbar .sw button{flex:none;width:52px}}@media(max-width:620px){.ct{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.ct button{min-width:0;padding-inline:4px}}
 .goods{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:32px 22px}.goods p{font-size:var(--fs-sm);color:var(--sub)}.pic{position:relative;aspect-ratio:760/364;background:#f0dcc8;border-radius:6px;margin-bottom:12px;overflow:hidden}.pic img,.pic i{position:absolute;inset:0;width:100%;height:100%}
 /* 마우스를 대면 사진이 살짝 떠오른다 */
 .goods .pic{transition:transform .32s cubic-bezier(.2,.8,.3,1),box-shadow .32s}.goods .pic img{transition:transform .5s cubic-bezier(.2,.8,.3,1)}@media(hover:hover){.goods a:hover .pic{transform:translateY(-9px) scale(1.015);box-shadow:0 18px 26px -8px #14233f52}.goods a:hover .pic img{transform:scale(1.05)}}.goods a:focus-visible .pic{transform:translateY(-9px);box-shadow:0 18px 26px -8px #14233f52}.goods a:active .pic{transform:translateY(-3px)}@media(prefers-reduced-motion:reduce){.goods .pic,.goods .pic img{transition:none}.goods a:hover .pic,.goods a:hover .pic img{transform:none}}
@@ -105,8 +108,9 @@ nav a{min-height:52px;padding:0;border-bottom:1px solid var(--line);font-size:va
 </div>
 
 <div data-v="products" hidden>
-<section class="band"><div class="in"><h1>제품</h1><p class="lead">제품을 누르면 색상과 원단을 골라 볼 수 있습니다. 그림은 예시이며 실제 제품과 다를 수 있습니다.</p>
-<div class="gf" id="gf" role="group" aria-label="제품 종류" style="margin:24px 0 26px"></div><div class="goods" id="gl"></div>
+<section class="band"><div class="in"><h1>제품</h1><p class="lead">공간을 고르고 우드색을 눌러 보세요. 제품을 누르면 더 자세히 볼 수 있습니다. 그림은 예시이며 실제 제품과 다를 수 있습니다.</p>
+<div class="gf ct" id="gf" role="group" aria-label="공간별 제품"></div>
+<div class="cbar"><p>우드색<output class="cn"></output></p><div class="sw wood" role="group" aria-label="우드색"></div></div><p class="sm sub" id="gd" aria-live="polite"></p><div class="goods" id="gl"></div>
 <p style="margin-top:32px"><a class="go alt" href="https://blog.naver.com/dym-ffurniture" target="_blank" rel="noopener">블로그에서 실제 사진 보기</a></p></div></section>
 </div>
 
@@ -212,7 +216,7 @@ footer{background:var(--navy);color:#fff;padding-block:30px calc(30px + env(safe
 }
 /* 휴대폰 가로 화면: 높이가 낮아 고정 요소가 화면을 가리지 않게 */
 @media(max-height:480px){
-  header{position:relative;top:0}html{scroll-padding-top:12px}
+  header,.cbar{position:relative;top:0}html{scroll-padding-top:12px}
   .bar{display:none}footer{padding-bottom:calc(30px + env(safe-area-inset-bottom,0px))}
   .hero{padding-block:22px 20px}.scene{height:78svh}
 }
@@ -234,7 +238,7 @@ const WD='desk exec meet train round dine lab custom cabinet drawer ward shoes b
 const im=(src,c='')=>`<img${c&&` class="${c}"`} src="${src}.webp" alt="" loading="lazy">`;
 // 나무 제품은 p/w1~w3.webp에 가로로 다섯 제품씩, 세로로 바탕·단색용·나뭇결용을 묶었다. 나머지는 p/n1.webp에 세로로 묶었다
 const PW=['desk exec meet cabinet builtin','custom train round dine lab','drawer ward shoes podium etc'].map(s=>s.split(' ')),PN='bench boss dinec locker meetc office partit sofa'.split(' ');
-const pic=k=>{const s=PW.findIndex(a=>a.includes(k)),L=(c,f,p)=>`<i class="${c}" style="background:url('p/${f}.webp') ${p}"></i>`;return s<0?L('','n1',`0 ${PN.indexOf(k)*100/7}%/100% 800%`):(k==='exec'?[['',0],['wx',2]]:[['',0],['w wd',1],['w gn',2]]).map(([c,r])=>L(c,'w'+(s+1),`${PW[s].indexOf(k)*25}% ${r*50}%/500% 300%`)).join('')};
+const pic=(k,x)=>{const s=PW.findIndex(a=>a.includes(k)),L=(c,f,p)=>`<i class="${c}" style="background:url('p/${f}.webp') ${p}"></i>`;return s<0?L('','n1',`0 ${PN.indexOf(k)*100/7}%/100% 800%`):(x||k==='exec'?[['',0],['wx',2]]:[['',0],['w wd',1],['w gn',2]]).map(([c,r])=>L(c,'w'+(s+1),`${PW[s].indexOf(k)*25}% ${r*50}%/500% 300%`)).join('')};
 const mx=(id,h)=>{const [r,g,b]=[1,3,5].map(k=>(parseInt(h.slice(k,k+2),16)/255*1.04).toFixed(3));$(id).setAttribute('values',`${r} 0 0 0 0 0 ${g} 0 0 0 0 0 ${b} 0 0 0 0 0 1 0`)};
 // ---- 가구 색상 ----
 const sws=(e,p,fn)=>{e.innerHTML=C.map((c,i)=>`<button type="button" aria-label="${c[0]}" title="${c[0]}" style="background:${c[1]}"></button>`).join('');[...e.children].forEach((b,i)=>b.onclick=()=>fn(i))};
@@ -253,8 +257,13 @@ const TK=['cabinet','ward','shoes','builtin'],kind=k=>k==='exec'?'fix':k==='part
 const card=g=>`<article data-k="${g[0]}"><a href="#p-${g[3]}"><div class="pic">${pic(g[3])}</div><h3>${g[1]}</h3><p>${g[2]}</p><p class="opt">${{cabinet:'2단·3단·5단, 색상 13종',ward:'1인~6인, 색상 13종'}[g[3]]||OPT[kind(g[3])]}</p></a></article>`;
 $('gl').innerHTML=G.map(card).join('');$('best').innerHTML=['desk','exec','meet','office','cabinet','builtin','sofa','partit'].map(k=>card(G.find(g=>g[3]===k))).join('');
 const btns=(e,a,fn)=>{e.innerHTML=a.map(t=>`<button type="button">${t}</button>`).join('');[...e.children].forEach((b,i)=>b.onclick=()=>fn(i))};
-const filt=i=>{on($('gf'),i);[...$('gl').children].forEach(a=>a.hidden=i>0&&+a.dataset.k!==i-1)};
-btns($('gf'),['전체 '+G.length,...T0.map((t,i)=>t+' '+G.filter(g=>g[0]===i).length)],filt);filt(0);
+// 공간별 분류: 이름, 안내, 보여 줄 제품(순서대로). "이름=그림"은 중역용 안에서 월낫색으로 보여 주는 제품
+const CT=[['사무실','사무실에 놓는 책상과 의자, 수납 가구입니다.','desk meet round lab custom office meetc sofa cabinet drawer ward shoes builtin partit'],['중역용','임원실 가구입니다. 나무 가구는 월낫 색상으로 보여 드립니다.','exec +meet +cabinet +ward boss sofa'],['업소용','식당과 카페, 휴게실에 놓는 가구입니다.','dine dinec round bench sofa'],['탈의실','탈의실과 현관에 놓는 가구입니다.','ward locker shoes bench builtin'],['교육장','교육장과 강의실, 강당에 놓는 가구입니다.','train meetc podium']].map(([n,d,k])=>[n,d,k.split(' ')]);
+const XE={exec:['중역 책상','임원실에 놓는 큰 책상입니다.'],'+meet':['중역 회의 책상','임원실에서 쓰는 회의용 책상입니다.'],'+cabinet':['중역 책장','책과 서류를 보관하는 장입니다.'],'+ward':['중역 옷장','외투를 보관하는 장입니다.']};
+const xcard=k=>`<article><a href="#p-exec"><div class="pic">${pic(k.replace('+',''),1)}</div><h3>${XE[k][0]}</h3><p>${XE[k][1]}</p><p class="opt">색상 월낫</p></a></article>`;
+let ci=0;const filt=i=>{ci=i;on($('gf'),i);const c=CT[i-1];$$('.cbar')[0].hidden=!!c&&c[0]==='중역용';$('gd').textContent=c?c[1]:'모든 제품을 한 번에 봅니다.';$('gl').innerHTML=(c?c[2].map(k=>c[0]==='중역용'&&XE[k]?xcard(k):card(G.find(g=>g[3]===k))):G.map(card)).join('')};
+btns($('gf'),[['전체',G.length],...CT.map(c=>[c[0],c[2].length])].map(([n,c])=>`${n}<small>${c}</small>`),filt);filt(0);
+{const hd=document.querySelector('header'),f=()=>document.documentElement.style.setProperty('--hh',hd.offsetHeight+'px');f();addEventListener('resize',f)}
 $$('.caselist').forEach(e=>e.innerHTML=[['단체 식탁과 의자','긴 식탁을 이어 놓아 여럿이 함께 식사할 수 있습니다. 팔걸이 의자도 같은 색으로 맞췄습니다.'],['블록 파티션','자리마다 블록 파티션을 두르고 책상과 서랍을 넣었습니다. 파티션에는 멀티탭을 달아 전원을 바로 쓸 수 있습니다.'],['교육장 접이식 책상과 의자','많은 인원이 교육받을 수 있도록 여러 줄로 놓았습니다. 쓰지 않을 때는 접어서 보관할 수 있습니다.']].map(([t,d],i)=>`<article class="case"><img src="c/${i+1}.webp" alt="${t}" loading="lazy"><h3 class="s">${t}</h3>${d&&`<p class="sm sub">${d}</p>`}</article>`).join(''));
 $('ck').innerHTML=T0.map((k,i)=>`<div><b>${k}</b>${[...G.filter(g=>g[0]===i).map(g=>g[1]),...[['상판 유리'],[],['수납장 번호키'],['파티션 유리']][i]].map((x,j)=>`<label><input type="checkbox" id="k${i}-${j}" value="${x}">${x}</label>`).join('')}</div>`).join('');
 const ask=(items,key,line,msg)=>{items.forEach(v=>{document.querySelector(`#ck input[value="${v}"]`).checked=true});if(line){const q=$('q-memo');q.value=[...q.value.split('\n').filter(l=>l.trim()&&!l.startsWith(key)),key+' '+line].join('\n');q.dispatchEvent(new Event('input',{bubbles:true}))}$('msg').textContent=msg;location.hash='contact'};
