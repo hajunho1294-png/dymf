@@ -265,7 +265,7 @@ const CT=[['사무실','사무실에 놓는 책상과 의자, 수납 가구입�
 const XE={exec:['중역 책상','임원실에 놓는 큰 책상입니다.'],'+meet':['중역 회의 책상','임원실에서 쓰는 회의용 책상입니다.'],'+cabinet':['중역 책장','책과 서류를 보관하는 장입니다.'],'+ward':['중역 옷장','외투를 보관하는 장입니다.']};
 const xcard=k=>`<article><a href="#p-exec"><div class="pic">${pic(k.replace('+',''),1)}</div><h3>${XE[k][0]}</h3><p>${XE[k][1]}</p><p class="opt">색상 월낫</p></a></article>`;
 // 3D 배치: 제품 화면이 보일 때만 d3.js를 불러온다
-let ci=0,D3=null,c3=5;window.dyTint=i=>{c3=i;D3&&D3.tint(C[i][1],C[i][2])};const d3go=again=>D3&&D3.show(['office','office','exec','store','locker','class'][ci],again);
+let ci=0,D3=null,c3=5;window.dyTint=i=>{c3=i;D3&&D3.tint(C[i][1],C[i][2])};const d3go=again=>D3&&D3.show(['all','office','exec','store','locker','class'][ci],again);
 new IntersectionObserver((e,o)=>{if(!e[0].isIntersecting)return;o.disconnect();const s=document.createElement('script'),no=()=>{$('d3').hidden=true};s.src='d3.js';s.onerror=no;s.onload=()=>{try{D3=dyScene($('d3'));D3.tint(C[c3][1],C[c3][2]);d3go()}catch(x){no()}};document.head.append(s)},{rootMargin:'200px'}).observe($('d3'));$('d3').querySelector('button').onclick=()=>d3go(1);
 const filt=i=>{ci=i;d3go(1);on($('gf'),i);const c=CT[i-1];$$('.cbar')[0].hidden=!!c&&c[0]==='중역용';$('gd').textContent=c?c[1]:'모든 제품을 한 번에 봅니다.';$('gl').innerHTML=(c?c[2].map(k=>c[0]==='중역용'&&XE[k]?xcard(k):card(G.find(g=>g[3]===k))):G.map(card)).join('')};
 btns($('gf'),[['전체',G.length],...CT.map(c=>[c[0],c[2].length])].map(([n,c])=>`${n}<small>${c}</small>`),filt);filt(0);
