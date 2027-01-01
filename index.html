@@ -271,7 +271,7 @@ const card=g=>`<article data-k="${g[0]}"><a href="#p-${g[3]}"><div class="pic">$
 $('gl').innerHTML=G.map(card).join('');$('best').innerHTML=['desk','exec','meet','office','cabinet','builtin','sofa','partit'].map(k=>card(G.find(g=>g[3]===k))).join('');
 const btns=(e,a,fn)=>{e.innerHTML=a.map(t=>`<button type="button">${t}</button>`).join('');[...e.children].forEach((b,i)=>b.onclick=()=>fn(i))};
 // 공간별 분류: 이름, 안내, 보여 줄 제품(순서대로). "이름=그림"은 중역용 안에서 흑단·티크로 보여 주는 제품
-const CT=[['사무실','사무실에 놓는 책상과 의자, 수납 가구입니다.','desk meet round lab custom office meetc sofa cabinet drawer ward shoes builtin partit'],['중역용','임원실 가구입니다. 색상은 흑단, 티크, 월낫, 로즈오크 네 가지입니다.','exec +meet +cabinet +ward boss sofa'],['업소용','식당과 카페, 휴게실에 놓는 가구입니다.','dine dinec round bench sofa'],['탈의실','탈의실과 현관에 놓는 가구입니다.','ward locker shoes bench builtin'],['교육장','교육장과 강의실, 강당에 놓는 가구입니다.','train meetc podium']].map(([n,d,k])=>[n,d,k.split(' ')]);
+const CT=[['사무실','사무실에 놓는 책상과 의자, 수납 가구입니다.','desk meet round lab custom office meetc sofa cabinet drawer ward shoes builtin locker partit'],['중역용','임원실 가구입니다. 색상은 흑단, 티크, 월낫, 로즈오크 네 가지입니다.','exec +meet +cabinet +ward boss sofa'],['업소용','식당과 카페, 휴게실에 놓는 가구입니다.','dine dinec round bench sofa'],['탈의실','탈의실과 현관에 놓는 가구입니다.','ward locker shoes bench builtin'],['교육장','교육장과 강의실, 강당에 놓는 가구입니다.','train meetc podium']].map(([n,d,k])=>[n,d,k.split(' ')]);
 const XE={exec:['중역 책상','임원실에 놓는 큰 책상입니다.'],'+meet':['중역 회의 책상','임원실에서 쓰는 회의용 책상입니다.'],'+cabinet':['중역 책장','책과 서류를 보관하는 장입니다.'],'+ward':['중역 옷장','외투를 보관하는 장입니다.']};
 const xcard=k=>`<article><a href="#p-exec"><div class="pic">${pic(k.replace('+',''),1)}</div><h3>${XE[k][0]}</h3><p>${XE[k][1]}</p><p class="opt">색상 4종</p></a></article>`;
 // 3D 배치: 제품 화면이 보일 때만 d3.js를 불러온다
